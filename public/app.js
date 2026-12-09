@@ -49,6 +49,11 @@
     s.rev = s.rev || {};     // listas finalizadas (correção)
     s.lidos = s.lidos || s.vistos || {}; // conceitos marcados como lidos (herda os abertos da v1.2)
     delete s.vistos;
+    // Histórico de tentativas finalizadas de cada lista (v1.6). Nada é apagado ao refazer.
+    s.hist = s.hist || {};
+    Object.keys(s.rev).forEach(function (k) {
+      if (!s.hist[k] || !s.hist[k].length) { var r = s.rev[k]; r.n = 1; s.hist[k] = [r]; }
+    });
     return s;
   }
   function salvar() {
@@ -504,7 +509,8 @@
         estado.rasc.treino = { ids: montarTreino(10), flags: {}, pick: {}, notas: {} };
         salvar(); renderEstudos();
       } }),
-      h("span", { class: "muted small", text: st.respondidas + " de " + st.total + " questões já feitas" + (st.respondidas ? " · " + (st.cls.solido || 0) + " sólidas" : "") })
+      h("span", { class: "muted small", text: st.respondidas + " de " + st.total + " questões já feitas" + (st.respondidas ? " · " + (st.cls.solido || 0) + " sólidas" : "") }),
+      h("button", { class: "btn sec", text: "Exportar respostas", title: "Gera um texto para colar na conversa com o Claude", onclick: abrirExportacao })
     ]));
 
     if (temTreino) {
@@ -610,6 +616,10 @@
     corpo.appendChild(h("p", { class: "muted small", style: "margin:4px 0 0", text: "Toque no nome para abrir a explicação e as questões do conceito. A caixinha marca como lido." }));
     corpo.appendChild(h("div", { class: "secao-tit", text: "Lista de questões do autor (estilo IF)" }));
     corpo.appendChild(renderLista(chave, ids, false, atualizaTagQuiz));
+    corpo.appendChild(h("div", { class: "rodada" }, [
+      h("button", { type: "button", class: "btn sec", text: "Nova rodada do autor", onclick: function () { novaRodada(card); } }),
+      h("span", { class: "muted small", text: "Abre uma nova tentativa na lista do autor e nas listas de todos os conceitos dele, de uma vez. As respostas anteriores ficam no histórico (botões T1, T2...)." })
+    ]));
     corpo.appendChild(h("div", { class: "secao-tit", text: "Desempenho por conceito" }));
     corpo.appendChild(h("p", { class: "muted small", style: "margin:0 0 6px", text: "Inclui as questões do autor e as de cada conceito. Toque no conceito para treinar." }));
     corpo.appendChild(desempenho);
@@ -617,6 +627,19 @@
     det.addEventListener("toggle", aoAlternarCard(det, card.id));
     if (abertos[card.id]) det.open = true;
     return det;
+  }
+
+  function novaRodada(card) {
+    var chaves = ["card:" + card.id].concat(card.conceitos.map(function (_, i) { return "conc:" + card.id + ":" + i; }));
+    var finalizadas = chaves.filter(function (k) { return estado.rev[k]; });
+    var andamento = chaves.filter(function (k) { return estado.rasc[k]; });
+    if (!finalizadas.length) { alert("Nenhuma lista deste autor foi finalizada ainda. Termine pelo menos uma para abrir uma nova rodada."); return; }
+    var msg = "Abrir uma nova rodada em " + finalizadas.length + " lista(s) finalizada(s) de " + nomeAutor(card) + "?\n\nAs respostas atuais ficam guardadas no histórico e podem ser revistas a qualquer momento.";
+    if (andamento.length) msg += "\n\n" + andamento.length + " lista(s) em andamento continuam como estão.";
+    if (!confirm(msg)) return;
+    finalizadas.forEach(function (k) { delete estado.rev[k]; });
+    salvar();
+    var y = window.scrollY; renderEstudos(); window.scrollTo(0, y);
   }
 
   // Cards abertos ficam abertos quando a aba é redesenhada.
@@ -780,13 +803,55 @@
   }
 
   // ---------- Lista de questões (responder → finalizar → correção) ----------
+  function contaCertas(t) {
+    return t.ids.filter(function (id) { var c = t.res[id]; return c === "solido" || c === "fragil" || c === "chute"; }).length;
+  }
+  // Todas as vezes que uma questão foi corrigida, em qualquer lista (do autor, do conceito ou treino).
+  function tentativasDaQuestao(id) {
+    var lista = [];
+    Object.keys(estado.hist).forEach(function (k) {
+      estado.hist[k].forEach(function (t) { if (t.res && t.res[id]) lista.push({ fim: t.fim, cls: t.res[id], chave: k, n: t.n }); });
+    });
+    lista.sort(function (a, b) { return a.fim < b.fim ? -1 : a.fim > b.fim ? 1 : 0; });
+    return lista;
+  }
+  function historicoQuestao(id) {
+    var l = tentativasDaQuestao(id);
+    if (l.length < 2) return "";
+    return "Histórico desta questão: " + l.map(function (x) { return fmtCurta(x.fim) + " " + CLS[x.cls].nome.toLowerCase(); }).join(" → ");
+  }
+
   function renderLista(chave, ids, mostrarOrigem, aoMudar) {
     var caixa = h("div", { class: "lista-q" });
+    var verTent = null; // número de uma tentativa antiga em exibição (somente leitura)
 
     function desenhar() {
       caixa.innerHTML = "";
-      if (estado.rev[chave]) desenharCorrecao(); else desenharResposta();
+      caixa.appendChild(barraTentativas());
+      var antiga = verTent && (estado.hist[chave] || []).filter(function (t) { return t.n === verTent; })[0];
+      if (antiga) desenharCorrecao(antiga, true);
+      else if (estado.rev[chave]) desenharCorrecao(estado.rev[chave], false);
+      else desenharResposta();
       if (aoMudar) aoMudar();
+    }
+
+    // Linha com as tentativas já finalizadas desta lista: toque para rever.
+    function barraTentativas() {
+      var hist = estado.hist[chave] || [];
+      if (!hist.length) return h("span");
+      var atual = estado.rev[chave];
+      var linha = h("div", { class: "tentativas" }, [h("span", { class: "muted small", text: "Tentativas:" })]);
+      hist.forEach(function (t) {
+        var certas = contaCertas(t);
+        var ativa = verTent ? verTent === t.n : (atual && atual.n === t.n);
+        linha.appendChild(h("button", { type: "button", class: "tent" + (ativa ? " ativa" : ""), title: "Finalizada em " + fmtData(t.fim),
+          text: "T" + t.n + " · " + certas + "/" + t.ids.length, onclick: function () {
+            verTent = (atual && atual.n === t.n) ? null : t.n; desenhar();
+          } }));
+      });
+      if (!atual || verTent) linha.appendChild(h("button", { type: "button", class: "tent" + (!verTent && !atual ? " ativa" : ""),
+        text: atual ? "Atual" : "Nova (em curso)", onclick: function () { verTent = null; desenhar(); } }));
+      return linha;
     }
 
     function rascunho() {
@@ -889,15 +954,18 @@
         reg.ult = acertou; reg.cls = cls; reg.d = iso(hoje());
         estado.quiz[id] = reg;
       });
-      estado.rev[chave] = { ids: ids, flags: rr.flags, pick: rr.pick, notas: rr.notas, res: res, fim: iso(hoje()) };
+      var hist = estado.hist[chave] = estado.hist[chave] || [];
+      var tent = { n: hist.length + 1, ids: ids, flags: rr.flags, pick: rr.pick, notas: rr.notas, res: res, fim: iso(hoje()) };
+      hist.push(tent);
+      estado.rev[chave] = tent;
       delete estado.rasc[chave];
+      verTent = null;
       salvar();
       desenhar();
       caixa.scrollIntoView({ behavior: "smooth", block: "start" });
     }
 
-    function desenharCorrecao() {
-      var rv = estado.rev[chave];
+    function desenharCorrecao(rv, antiga) {
       var cont = {}, certas = 0;
       rv.ids.forEach(function (id) {
         var c = rv.res[id]; cont[c] = (cont[c] || 0) + 1;
@@ -905,8 +973,9 @@
       });
       var resumo = h("div", { class: "resultado" }, [
         h("div", { class: "res-top" }, [
-          h("div", {}, [h("span", { class: "res-num", text: certas + "/" + rv.ids.length }), h("span", { class: "muted small", text: " certas · finalizada em " + fmtData(rv.fim) })]),
-          h("button", { class: "btn sec", text: "Refazer lista", onclick: refazer })
+          h("div", {}, [h("span", { class: "res-num", text: certas + "/" + rv.ids.length }), h("span", { class: "muted small", text: " certas · tentativa " + (rv.n || 1) + " · finalizada em " + fmtData(rv.fim) })]),
+          antiga ? h("button", { class: "btn sec", text: "Voltar à atual", onclick: function () { verTent = null; desenhar(); } })
+                 : h("button", { class: "btn sec", text: "Nova tentativa", title: "Esta tentativa fica guardada no histórico", onclick: refazer })
         ]),
         h("div", { class: "chips-cls" }, CLS_ORDEM.filter(function (k) { return cont[k]; }).map(function (k) {
           return h("span", { class: "tag " + CLS[k].tag, text: cont[k] + " × " + CLS[k].nome });
@@ -914,10 +983,13 @@
       ]);
       var prior = (cont.falsa || 0) + (cont.eliminou || 0);
       if (prior) resumo.appendChild(h("p", { class: "small", style: "margin:8px 0 0", text: "Revise primeiro as marcadas como falsa certeza e correta eliminada: nelas o problema é o conceito, não a dúvida." }));
+      if (antiga) resumo.appendChild(h("p", { class: "small muted", style: "margin:8px 0 0", text: "Você está vendo uma tentativa antiga, guardada no histórico. Ela não muda a pontuação, que usa sempre a tentativa mais recente." }));
       caixa.appendChild(resumo);
 
       rv.ids.forEach(function (id, idx) { caixa.appendChild(questaoCorrigida(id, idx + 1, rv)); });
-      caixa.appendChild(h("div", { class: "fim-lista" }, [h("span"), h("button", { class: "btn sec", text: "Refazer lista", onclick: refazer })]));
+      caixa.appendChild(h("div", { class: "fim-lista" }, [h("span"), antiga
+        ? h("button", { class: "btn sec", text: "Voltar à atual", onclick: function () { verTent = null; desenhar(); } })
+        : h("button", { class: "btn sec", text: "Nova tentativa", onclick: refazer })]));
     }
 
     function questaoCorrigida(id, num, rv) {
@@ -950,13 +1022,15 @@
       });
       box.appendChild(h("div", { class: "expl" }, [h("b", { text: "Comentário: " }), q.e]));
       if (rv.notas && rv.notas[id]) box.appendChild(h("div", { class: "nota-lida small" }, [h("b", { text: "Seu raciocínio: " }), rv.notas[id]]));
-      var hist = estado.quiz[id];
-      if (hist && hist.t > 1) box.appendChild(h("div", { class: "muted small", style: "margin-top:6px", text: "Histórico: " + hist.a + " acerto(s) em " + hist.t + " tentativa(s)" }));
+      var linhaHist = historicoQuestao(id);
+      if (linhaHist) box.appendChild(h("div", { class: "muted small", style: "margin-top:6px", text: linhaHist }));
       return box;
     }
 
     function refazer() {
+      // A tentativa atual já está no histórico; aqui só se abre uma nova.
       delete estado.rev[chave];
+      verTent = null;
       if (chave === "treino") estado.rasc.treino = { ids: ids, flags: {}, pick: {}, notas: {} };
       salvar();
       desenhar();
@@ -1007,6 +1081,137 @@
     });
     corpo.appendChild(g);
   }
+
+  // ---------- Exportar respostas em texto (para colar no Claude) ----------
+  var janelaExp = null;
+  function abrirExportacao() {
+    if (!janelaExp) {
+      janelaExp = h("dialog", { class: "janela" });
+      janelaExp.addEventListener("click", function (ev) { if (ev.target === janelaExp) janelaExp.close(); });
+      document.body.appendChild(janelaExp);
+    }
+    var selAutor = h("select", {}, [h("option", { value: "", text: "Todos os autores" })].concat(
+      window.PEDAGOGIA.slice().sort(function (a, b) { return a.ordem - b.ordem; }).map(function (c) { return h("option", { value: c.id, text: c.curto || nomeAutor(c) }); })));
+    var selTent = h("select", {}, [h("option", { value: "ultima", text: "Só a última tentativa de cada lista" }), h("option", { value: "todas", text: "Todas as tentativas" })]);
+    var selQ = h("select", {}, [h("option", { value: "todas", text: "Todas as questões" }), h("option", { value: "problemas", text: "Só as que não foram certeza e acerto" })]);
+    var selFmt = h("select", {}, [h("option", { value: "completo", text: "Completo (com textos)" }), h("option", { value: "compacto", text: "Compacto (só códigos e flags)" })]);
+    var saida = h("textarea", { class: "exp-texto", readonly: "", rows: "12" });
+    var info = h("p", { class: "muted small", style: "margin:6px 0 0" });
+    var msg = h("span", { class: "small", style: "color:var(--ok)" });
+    function gerar() {
+      var t = textoExportacao({ autor: selAutor.value, tent: selTent.value, q: selQ.value, fmt: selFmt.value });
+      saida.value = t.texto;
+      info.textContent = t.listas + " lista(s), " + t.questoes + " questão(ões), " + t.texto.length.toLocaleString("pt-BR") + " caracteres." +
+        (t.texto.length > 60000 ? " Ficou grande: filtre por autor ou use o formato compacto para colar no chat." : "");
+      msg.textContent = "";
+    }
+    [selAutor, selTent, selQ, selFmt].forEach(function (s) { s.addEventListener("change", gerar); });
+    function copiar() {
+      var ok = function () { msg.textContent = "Copiado. É só colar na conversa."; };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(saida.value).then(ok, function () { saida.select(); document.execCommand("copy"); ok(); });
+      else { saida.select(); document.execCommand("copy"); ok(); }
+    }
+    function baixar() {
+      var blob = new Blob([saida.value], { type: "text/plain;charset=utf-8" });
+      var a = h("a", { href: URL.createObjectURL(blob), download: "ifsp26-respostas-" + iso(hoje()) + ".txt" });
+      document.body.appendChild(a); a.click(); a.remove();
+    }
+    janelaExp.innerHTML = "";
+    janelaExp.appendChild(h("div", { class: "jan-in" }, [
+      h("div", { class: "jan-topo" }, [
+        h("span", { class: "muted small", text: "Exportar respostas" }),
+        h("button", { type: "button", class: "jan-x", "aria-label": "Fechar", text: "×", onclick: function () { janelaExp.close(); } })
+      ]),
+      h("h3", { class: "jan-tit", text: "Texto para o Claude avaliar" }),
+      h("p", { class: "small", style: "margin:0 0 10px", text: "Gera um texto com as questões das listas finalizadas, as suas flags em cada alternativa, a resposta, o gabarito, a classificação e o raciocínio anotado. Copie e cole na conversa." }),
+      h("div", { class: "form exp-form" }, [
+        h("label", {}, ["Autor", selAutor]), h("label", {}, ["Tentativas", selTent]),
+        h("label", {}, ["Questões", selQ]), h("label", {}, ["Formato", selFmt])
+      ]),
+      saida, info,
+      h("div", { class: "jan-nav" }, [
+        h("button", { type: "button", class: "btn sec", text: "Baixar .txt", onclick: baixar }),
+        msg,
+        h("button", { type: "button", class: "btn", text: "Copiar texto", onclick: copiar })
+      ])
+    ]));
+    gerar();
+    if (!janelaExp.open) janelaExp.showModal();
+  }
+
+  function textoExportacao(op) {
+    var L = [], nListas = 0, nQ = 0;
+    var compacto = op.fmt === "compacto";
+    L.push("EXPORTAÇÃO IFSP26 v" + window.BASE.versao + " · " + fmtData(iso(hoje())));
+    L.push("Flags por alternativa (ordem A B C D): E=Excluída, T=Talvez, A=Acho que é, C=Certeza, -=sem flag. Asterisco = escolhida no desempate.");
+    L.push("Domínio 0-100 pela última tentativa de cada questão: certeza e acertou=100, acertou com dúvida=60, chute=25, erro=0.");
+    L.push("");
+    var cards = window.PEDAGOGIA.slice().sort(function (a, b) { return a.ordem - b.ordem; }).filter(function (c) { return !op.autor || c.id === op.autor; });
+    L.push("RESUMO");
+    cards.forEach(function (c) {
+      var p = pontuar(IDS_AUTOR[c.id]);
+      L.push("- " + (c.curto || nomeAutor(c)) + ": domínio " + (p.resp ? p.dominio : "–") + " · " + p.resp + "/" + p.total + " questões feitas" + (p.alertas ? " · " + p.alertas + " alerta(s)" : ""));
+    });
+    L.push("");
+
+    function tentativasDe(chave) {
+      var h0 = estado.hist[chave] || [];
+      if (!h0.length) return [];
+      return op.tent === "todas" ? h0 : [h0[h0.length - 1]];
+    }
+    function bloco(titulo, chave, filtroId) {
+      tentativasDe(chave).forEach(function (t) {
+        var ids = t.ids.filter(function (id) {
+          if (filtroId && !filtroId(id)) return false;
+          return op.q !== "problemas" || t.res[id] !== "solido";
+        });
+        if (!ids.length) return;
+        nListas++;
+        var total = (estado.hist[chave] || []).length;
+        L.push("--- " + titulo + " · tentativa " + t.n + " de " + total + " · " + fmtData(t.fim) + " · " + contaCertas(t) + "/" + t.ids.length + " certas ---");
+        ids.forEach(function (id) {
+          nQ++;
+          var q = MAPA_Q[id].q, fl = t.flags[id] || ["", "", "", ""], r = resposta(fl, t.pick[id]);
+          var minha = r.i === undefined ? "em branco" : LETRAS[r.i] + (r.empate ? "*" : "");
+          var flags = fl.map(function (f) { return f || "-"; }).join(" ");
+          if (compacto) {
+            L.push("[" + id + "] flags " + flags + " | resp " + minha + " | gab " + LETRAS[q.c] + " | " + CLS[t.res[id]].nome + (t.notas && t.notas[id] ? " | nota: " + t.notas[id].replace(/\s+/g, " ") : ""));
+            return;
+          }
+          L.push("[" + id + "] " + q.q);
+          q.o.forEach(function (txt, i) {
+            var marcas = [];
+            if (r.i === i) marcas.push("SUA RESPOSTA");
+            if (q.c === i) marcas.push("GABARITO");
+            L.push("  " + LETRAS[i] + ") [" + (fl[i] || "-") + "] " + txt + (marcas.length ? "  <= " + marcas.join(" / ") : ""));
+          });
+          L.push("  Resultado: " + CLS[t.res[id]].nome + " (" + CLS[t.res[id]].dica + ")");
+          if (t.notas && t.notas[id]) L.push("  Raciocínio: " + t.notas[id].replace(/\s+/g, " "));
+          L.push("");
+        });
+        L.push("");
+      });
+    }
+    cards.forEach(function (c) {
+      var antes = L.length;
+      L.push("=== " + nomeAutor(c) + " · " + c.obra + " ===");
+      var cab = L.length;
+      bloco("Lista do autor", "card:" + c.id);
+      c.conceitos.forEach(function (nome, i) { bloco("Conceito: " + nome, "conc:" + c.id + ":" + i); });
+      if (L.length === cab) L.splice(antes, L.length - antes);
+    });
+    var doAutor = op.autor ? function (id) { return MAPA_Q[id].card.id === op.autor; } : null;
+    var antesT = L.length;
+    L.push("=== Treinos aleatórios ===");
+    var cabT = L.length;
+    bloco("Treino", "treino", doAutor);
+    if (L.length === cabT) L.splice(antesT, L.length - antesT);
+    if (!nListas) L.push("Nenhuma lista finalizada com esses filtros.");
+    var emCurso = Object.keys(estado.rasc).length;
+    if (emCurso) L.push("(Há " + emCurso + " lista(s) em andamento, ainda não finalizadas, que não entram aqui.)");
+    return { texto: L.join("\n"), listas: nListas, questoes: nQ };
+  }
+  document.getElementById("btn-texto").addEventListener("click", abrirExportacao);
 
   // ---------- Backup ----------
   document.getElementById("btn-exportar").addEventListener("click", function () {

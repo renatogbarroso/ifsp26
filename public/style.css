@@ -426,3 +426,17 @@ body.compacto .topo { box-shadow: 0 2px 8px rgba(0, 0, 0, .12); }
 .barra-card .tit { font-weight: 600; font-size: .9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
 .barra-card .seta { width: 30px; height: 30px; border: 0; cursor: pointer; }
 .barra-card .seta::before { transform: translateY(2px) rotate(-135deg); }
+
+/* ---------- v1.6: tentativas e exportação ---------- */
+.tentativas { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 10px 0 4px; }
+.tent {
+  border: 1px solid var(--line); background: var(--surface); color: var(--ink-2); border-radius: 99px;
+  padding: 3px 10px; font-size: .8rem; font-variant-numeric: tabular-nums;
+}
+.tent:hover { border-color: var(--accent); }
+.tent.ativa { background: var(--accent); border-color: var(--accent); color: #fff; }
+.rodada { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--line); }
+.rodada .muted { flex: 1; min-width: 200px; }
+.exp-form { margin-bottom: 10px; }
+.exp-form select { max-width: 100%; }
+.exp-texto { width: 100%; font: 12px/1.45 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; resize: vertical; }
