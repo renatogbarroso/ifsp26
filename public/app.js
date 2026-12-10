@@ -225,7 +225,7 @@
   }
 
   // ---------- Abas ----------
-  var renders = { painel: renderPainel, estudos: renderEstudos, agenda: renderAgenda, docs: renderDocs };
+  var renders = { painel: renderPainel, estudos: renderEstudos, revisao: renderRevisao, agenda: renderAgenda, docs: renderDocs };
   function abrir(aba) {
     if (!renders[aba]) aba = "painel";
     document.querySelectorAll(".abas button").forEach(function (b) { b.setAttribute("aria-selected", b.dataset.aba === aba ? "true" : "false"); });
@@ -407,6 +407,24 @@
     bloco.appendChild(h("div", { class: "mt" }, [form]));
     bloco.appendChild(recentes);
     return bloco;
+  }
+
+  // ---------- Revisão (v1.7) ----------
+  // O índice usa botões (data-ir) e não links com #, porque o # troca de aba.
+  function renderRevisao() {
+    var raiz = document.getElementById("aba-revisao");
+    if (raiz.getAttribute("data-pronto")) return;
+    raiz.innerHTML = (window.REVISAO && window.REVISAO.html) || "<p class='muted'>Revisão indisponível.</p>";
+    raiz.querySelectorAll("[data-ir]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var alvo = document.getElementById(b.getAttribute("data-ir"));
+        if (alvo) alvo.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+    raiz.querySelectorAll(".rv-sec").forEach(function (sec) {
+      sec.appendChild(h("button", { class: "link small rv-topo", text: "Voltar ao índice", onclick: function () { window.scrollTo({ top: 0, behavior: "smooth" }); } }));
+    });
+    raiz.setAttribute("data-pronto", "1");
   }
 
   // ---------- Agenda ----------

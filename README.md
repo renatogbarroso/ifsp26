@@ -6,6 +6,7 @@ Painel de estudos para o concurso docente do IFSP (Edital 183/2026), área de In
 
 - **Painel:** contadores (fim das inscrições, objetiva, didática), evolução dos estudos, próximos eventos e registro de horas de estudo.
 - **Estudos:** divisões da prova. Pedagogia tem um card por obra da bibliografia oficial, com resumo, conceitos-chave e 5 questões no estilo IF. Legislação e Informática estão com a estrutura pronta.
+- **Revisão:** revisão de véspera das 9 obras de pedagogia, com esquemas e as pegadinhas que mais caem.
 - **Agenda:** cronograma previsto do edital.
 - **Documentos:** links oficiais (edital, retificação, conteúdo programático, leis).
 
@@ -19,6 +20,7 @@ public/
   data/base.js      agenda, links, áreas e legislação
   data/pedagogia.js cards e questões de autor (pedagogia)
   data/conceitos.js explicação dos conceitos-chave
+  data/revisao.js   página de revisão de pedagogia
   data/qconc-*.js   questões por conceito-chave (3 por conceito)
 wrangler.jsonc      configuração do Cloudflare (publica a pasta public/)
 ```
