@@ -278,6 +278,97 @@ window.LEGIS = {
             ]
           }
         ]
+      },
+      {
+        t: "Bloco 4 · Estrutura e dirigentes",
+        arts: "arts. 9º a 13",
+        questoes: [
+          {
+            q: "Segundo o art. 10 da Lei nº 11.892/2008, quanto à administração dos Institutos Federais, é correto afirmar que:",
+            o: [
+              "Seus órgãos superiores são o Colégio de Dirigentes, de caráter consultivo, e o Conselho Superior, de caráter consultivo e deliberativo, ambos presididos pelo Reitor.",
+              "O Colégio de Dirigentes tem caráter deliberativo, e o Conselho Superior, caráter apenas consultivo.",
+              "O Colégio de Dirigentes é presidido pelo Reitor, e o Conselho Superior é presidido por membro eleito entre seus pares.",
+              "O Colégio de Dirigentes é composto pelo Reitor, pelos Pró-Reitores e por representantes dos docentes e dos discentes."
+            ],
+            c: 0,
+            e: "Colégio de Dirigentes: só consultivo, só gestores (Reitor, Pró-Reitores e Diretores-Gerais). Conselho Superior: consultivo e deliberativo, com toda a comunidade e a sociedade. O Reitor preside os dois.",
+            x: [
+              "Correta. Art. 10, caput e §§ 1º a 3º.",
+              "Inverte as naturezas. Quem delibera é o Conselho Superior; o Colégio de Dirigentes só aconselha.",
+              "Troca a presidência. O Reitor preside os dois órgãos (§ 1º).",
+              "Mistura as composições. Docentes e discentes ficam no Conselho Superior; o Colégio de Dirigentes reúne Reitor, Pró-Reitores e Diretores-Gerais dos campi."
+            ]
+          },
+          {
+            q: "De acordo com o art. 12 da Lei nº 11.892/2008, com a redação dada pela Lei nº 15.367/2026, os Reitores dos Institutos Federais serão nomeados:",
+            o: [
+              "Pelo Ministro da Educação, a partir de lista tríplice elaborada pelo Conselho Superior.",
+              "Pelo Presidente da República, para mandato de 4 anos, permitidas duas reconduções, após consulta à comunidade escolar.",
+              "Pelo Presidente da República, após consulta à comunidade escolar, atribuindo-se o peso de 70% à manifestação do corpo docente.",
+              "Pelo Presidente da República, para mandato de 4 anos, permitida uma recondução, após consulta à comunidade escolar com peso de 1/3 para cada segmento (docentes, técnico-administrativos e discentes), devendo ser escolhido o candidato mais votado."
+            ],
+            c: 3,
+            e: "Nos IFs a consulta é paritária (1/3 por segmento). A Lei 15.367/2026 deixou expresso que deve ser nomeado o candidato com o maior número de votos.",
+            x: [
+              "Troca a autoridade (é o Presidente da República) e usa a lista tríplice, que não existe nos IFs e foi extinta também nas universidades pela Lei 15.367/2026.",
+              "Troca o número de reconduções. É uma só.",
+              "Usa o peso de 70% para docentes, regra antiga das universidades federais. Nos IFs os pesos são iguais: 1/3 para cada segmento.",
+              "Correta. Art. 12, caput, na redação da Lei 15.367/2026."
+            ]
+          },
+          {
+            q: "Conforme o § 1º do art. 12 da Lei nº 11.892/2008, em sua redação vigente, poderão candidatar-se ao cargo de Reitor:",
+            o: [
+              "Quaisquer servidores efetivos do Instituto Federal, docentes ou técnico-administrativos de nível superior, com o mínimo de 5 anos de efetivo exercício.",
+              "Os docentes com o mínimo de 3 anos de efetivo exercício na instituição que possuam o título de doutor.",
+              "Os docentes do Quadro de Pessoal Ativo Permanente de qualquer dos campi, com o mínimo de 5 anos de efetivo exercício em instituição federal de educação profissional e tecnológica, que possuam o título de doutor ou estejam posicionados na Classe C, nível 4, ou na Classe Titular da carreira EBTT.",
+              "Os docentes com título de mestre e o mínimo de 5 anos de efetivo exercício em qualquer instituição pública de ensino."
+            ],
+            c: 2,
+            e: "Reitor: só docente, 5 anos em instituição federal de EPT e doutorado OU posição alta na carreira. A Lei 15.367/2026 trocou a referência antiga (classes DIV ou DV, ou Professor Associado) por Classe C, nível 4, ou Titular.",
+            x: [
+              "Mistura com a regra do Diretor-Geral e dos Pró-Reitores, que admite técnico-administrativo de nível superior. Para Reitor, só docente.",
+              "Troca o tempo: são 5 anos, e em instituição federal de educação profissional e tecnológica, não só na própria instituição.",
+              "Correta. Art. 12, § 1º, I e II, na redação da Lei 15.367/2026.",
+              "Rebaixa o título (mestrado não basta sozinho) e amplia o local de exercício para 'qualquer instituição pública de ensino'."
+            ]
+          },
+          {
+            q: "Nos termos do art. 13 da Lei nº 11.892/2008, os campi que integram os Institutos Federais serão dirigidos por Diretores-Gerais:",
+            o: [
+              "Nomeados pelo Presidente da República, após consulta à comunidade do campus.",
+              "Nomeados pelo Reitor, para mandato de 4 anos, permitida uma recondução, após processo de consulta à comunidade do respectivo campus, com peso de 1/3 para cada segmento.",
+              "De livre nomeação e exoneração pelo Reitor, sem necessidade de consulta à comunidade.",
+              "Eleitos pelo Conselho Superior entre os servidores do campus, para mandato de 2 anos."
+            ],
+            c: 1,
+            e: "Mesma lógica do Reitor, um degrau abaixo: quem nomeia é o Reitor, depois de consulta ao campus, com mandato de 4 anos, uma recondução e pesos iguais.",
+            x: [
+              "Troca a autoridade. O Presidente nomeia o Reitor; o Diretor-Geral é nomeado pelo Reitor.",
+              "Correta. Art. 13, caput.",
+              "Tira a consulta à comunidade, que é obrigatória.",
+              "Inventa eleição pelo Conselho Superior e muda o mandato (são 4 anos)."
+            ]
+          },
+          {
+            q: "Sobre a estrutura dos Institutos Federais na Lei nº 11.892/2008, analise as afirmativas.\nI. Podem candidatar-se a Diretor-Geral de campus servidores técnico-administrativos efetivos com formação de nível superior, desde que atendidos os demais requisitos legais.\nII. Os Pró-Reitores são nomeados pelo Presidente da República.\nIII. Cada Instituto Federal terá proposta orçamentária anual identificada para cada campus e para a reitoria, exceto no que diz respeito a pessoal, encargos sociais e benefícios aos servidores.\nEstá correto o que se afirma em:",
+            o: [
+              "I, apenas.",
+              "II e III, apenas.",
+              "I, II e III.",
+              "I e III, apenas."
+            ],
+            c: 3,
+            e: "Quem nomeia quem: Presidente → Reitor; Reitor → Pró-Reitores e Diretores-Gerais. E o orçamento é separado por campus e reitoria, mas pessoal, encargos e benefícios ficam fora dessa separação (art. 9º).",
+            x: [
+              "Incompleta: a III também está correta (art. 9º).",
+              "A II está errada (Pró-Reitores são nomeados pelo Reitor, art. 11, § 3º) e falta a I.",
+              "A II está errada, então não podem ser todas.",
+              "Correta. I é o art. 13, § 1º; III é o art. 9º."
+            ]
+          }
+        ]
       }
     ]
   }
