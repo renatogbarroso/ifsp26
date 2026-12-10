@@ -96,6 +96,97 @@ window.LEGIS = {
             ]
           }
         ]
+      },
+      {
+        t: "Bloco 2 · Finalidades, características e objetivos",
+        arts: "arts. 6º e 7º",
+        questoes: [
+          {
+            q: "Conforme o art. 7º, inciso I, da Lei nº 11.892/2008, é objetivo dos Institutos Federais ministrar educação profissional técnica de nível médio:",
+            o: [
+              "Exclusivamente na forma de cursos integrados, para os concluintes do ensino fundamental.",
+              "Prioritariamente nas formas concomitante e subsequente, para os concluintes do ensino médio.",
+              "Prioritariamente na forma de cursos integrados, apenas para os concluintes do ensino fundamental, vedada a oferta ao público da educação de jovens e adultos.",
+              "Prioritariamente na forma de cursos integrados, para os concluintes do ensino fundamental e para o público da educação de jovens e adultos."
+            ],
+            c: 3,
+            e: "Três palavras-chave do inciso I: 'prioritariamente', 'cursos integrados' e o público duplo (concluintes do fundamental e EJA).",
+            x: [
+              "Troca de 'prioritariamente' por 'exclusivamente' e corta o público da EJA. Concomitante e subsequente continuam permitidos; só não são a prioridade.",
+              "Inverte a prioridade. A prioridade é o integrado, que pressupõe aluno que acabou o fundamental.",
+              "Inventa uma vedação. A EJA está expressamente no inciso I (é a base do PROEJA).",
+              "Correta. Redação do art. 7º, I."
+            ]
+          },
+          {
+            q: "Entre as alternativas abaixo, assinale a que corresponde a uma FINALIDADE e característica dos Institutos Federais (art. 6º da Lei nº 11.892/2008), e não a um dos seus objetivos (art. 7º).",
+            o: [
+              "Qualificar-se como centro de referência no apoio à oferta do ensino de ciências nas instituições públicas de ensino, oferecendo capacitação técnica e atualização pedagógica aos docentes das redes públicas de ensino.",
+              "Ministrar cursos de formação inicial e continuada de trabalhadores, em todos os níveis de escolaridade, nas áreas da educação profissional e tecnológica.",
+              "Desenvolver atividades de extensão de acordo com os princípios e finalidades da educação profissional e tecnológica.",
+              "Ministrar em nível de educação superior cursos de licenciatura, sobretudo nas áreas de ciências e matemática."
+            ],
+            c: 0,
+            e: "Regra prática: o art. 6º fala do que o IF É ou deve SE TORNAR (centro de excelência, centro de referência, integração e verticalização). O art. 7º fala do que o IF FAZ, quase sempre com o verbo 'ministrar' (cursos).",
+            x: [
+              "Correta. É o art. 6º, VI. 'Qualificar-se como' indica característica, típica do art. 6º.",
+              "É objetivo: art. 7º, II (formação inicial e continuada, FIC).",
+              "É objetivo: art. 7º, IV (extensão).",
+              "É objetivo: art. 7º, VI, alínea b (licenciaturas)."
+            ]
+          },
+          {
+            q: "Considerando as finalidades e características dos Institutos Federais previstas no art. 6º da Lei nº 11.892/2008, analise as afirmativas.\nI. Constituir-se em centro de excelência na oferta do ensino de ciências, em geral, e de ciências aplicadas, em particular.\nII. Qualificar-se como centro de referência no apoio à oferta do ensino de ciências nas instituições privadas de ensino.\nIII. Promover a produção, o desenvolvimento e a transferência de tecnologias sociais, notadamente as voltadas à preservação do meio ambiente.\nEstá correto o que se afirma em:",
+            o: [
+              "I, apenas.",
+              "II e III, apenas.",
+              "I e III, apenas.",
+              "I, II e III."
+            ],
+            c: 2,
+            e: "A II troca 'públicas' por 'privadas'. O apoio do IF ao ensino de ciências é para as instituições públicas e para os docentes das redes públicas (art. 6º, VI).",
+            x: [
+              "Incompleta: a III também está correta (art. 6º, IX).",
+              "A II está errada (troca de público por privado) e falta a I, que está certa (art. 6º, V).",
+              "Correta. I é o inciso V (centro de excelência) e III é o inciso IX (tecnologias sociais e meio ambiente).",
+              "A II está errada, então não podem ser todas."
+            ]
+          },
+          {
+            q: "De acordo com o art. 7º, inciso VI, alínea b, da Lei nº 11.892/2008, os Institutos Federais devem ministrar cursos de licenciatura, bem como programas especiais de formação pedagógica, com vistas na formação de professores:",
+            o: [
+              "Exclusivamente para a educação profissional e tecnológica.",
+              "Para a educação básica, sobretudo nas áreas de ciências e matemática, e para a educação profissional.",
+              "Para a educação básica, sobretudo nas áreas de linguagens e ciências humanas.",
+              "Para a educação superior, vedados os programas especiais de formação pedagógica."
+            ],
+            c: 1,
+            e: "Ciências e matemática é o par que cai. E os programas especiais de formação pedagógica estão expressamente previstos: servem, por exemplo, para bacharéis e tecnólogos que dão aula no IF.",
+            x: [
+              "Restringe ('exclusivamente') e perde a educação básica, que é o foco principal da alínea b.",
+              "Correta. Redação da alínea b: educação básica, sobretudo ciências e matemática, e educação profissional.",
+              "Troca as áreas. A lei prioriza ciências e matemática, não linguagens e humanas.",
+              "Erra o nível (a formação é para a educação básica e a profissional) e inventa uma vedação ao que a lei prevê."
+            ]
+          },
+          {
+            q: "Sobre os objetivos dos Institutos Federais previstos no art. 7º da Lei nº 11.892/2008, assinale a alternativa correta.",
+            o: [
+              "Os cursos de formação inicial e continuada de trabalhadores destinam-se apenas a quem já concluiu o ensino médio.",
+              "Os Institutos Federais podem ofertar pós-graduação lato sensu, mas a pós-graduação stricto sensu é reservada às universidades federais.",
+              "Os cursos de formação inicial e continuada de trabalhadores visam à capacitação, ao aperfeiçoamento, à especialização e à atualização de profissionais, em todos os níveis de escolaridade, nas áreas da educação profissional e tecnológica.",
+              "A oferta de cursos de bacharelado e engenharia é vedada aos Institutos Federais, que devem concentrar a educação superior nos cursos superiores de tecnologia."
+            ],
+            c: 2,
+            e: "O art. 7º, VI, autoriza toda a escada da educação superior: tecnologia (a), licenciatura (b), bacharelado e engenharia (c), especialização lato sensu (d) e mestrado e doutorado stricto sensu (e). É a verticalização na prática.",
+            x: [
+              "Restrição inventada. A FIC é 'em todos os níveis de escolaridade' (art. 7º, II).",
+              "Errada: a alínea e do inciso VI prevê mestrado e doutorado (stricto sensu) nos IFs.",
+              "Correta. Redação do art. 7º, II.",
+              "Errada: a alínea c do inciso VI prevê bacharelado e engenharia."
+            ]
+          }
+        ]
       }
     ]
   }
