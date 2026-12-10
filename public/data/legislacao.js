@@ -187,6 +187,97 @@ window.LEGIS = {
             ]
           }
         ]
+      },
+      {
+        t: "Bloco 3 · Percentuais de vagas",
+        arts: "art. 8º",
+        questoes: [
+          {
+            q: "Nos termos do art. 8º da Lei nº 11.892/2008, em cada exercício, o Instituto Federal deverá garantir:",
+            o: [
+              "O máximo de 50% de suas vagas para a educação profissional técnica de nível médio e o máximo de 20% para os cursos de licenciatura.",
+              "O mínimo de 50% de suas vagas para a educação profissional técnica de nível médio e o mínimo de 20% para cursos de licenciatura e programas especiais de formação pedagógica.",
+              "O mínimo de 50% de suas vagas para cursos técnicos integrados ao ensino médio e o mínimo de 20% para cursos superiores de tecnologia.",
+              "O mínimo de 20% de suas vagas para a educação profissional técnica de nível médio e o mínimo de 50% para a formação de professores."
+            ],
+            c: 1,
+            e: "O art. 8º não escreve 'técnico' nem 'licenciatura': remete ao art. 7º, I (técnico de nível médio, em todas as formas) e ao art. 7º, VI, b (licenciaturas e programas especiais de formação pedagógica). São mínimos, contados em cada exercício.",
+            x: [
+              "Troca 'mínimo' por 'máximo'. Os percentuais são pisos, não tetos.",
+              "Correta. 50% para o art. 7º, I, e 20% para o art. 7º, VI, b.",
+              "Restringe os 50% ao integrado (o integrado é só a forma prioritária) e troca as licenciaturas pelos cursos de tecnologia (alínea a, não b).",
+              "Inverte os números: 50% é do técnico e 20% é da formação de professores."
+            ]
+          },
+          {
+            q: "De acordo com o § 2º do art. 8º da Lei nº 11.892/2008, nas regiões em que as demandas sociais pela formação em nível superior justificarem, o ajuste da oferta desse nível de ensino poderá ser autorizado:",
+            o: [
+              "Pelo Reitor, independentemente de anuência do Ministério da Educação, desde que ouvido o Colégio de Dirigentes.",
+              "Pelo Ministério da Educação, por portaria, podendo ser reduzido o mínimo de vagas destinado à educação profissional técnica de nível médio.",
+              "Pelo Conselho Superior do Instituto Federal, com anuência do Ministério da Educação, sem prejuízo do índice definido no caput do artigo.",
+              "Pelo Colégio de Dirigentes, com anuência do Conselho Superior, permitida a redução do percentual destinado às licenciaturas."
+            ],
+            c: 2,
+            e: "Três elementos do § 2º: quem decide (Conselho Superior), com quem (anuência do MEC) e o limite (sem prejuízo do índice do caput).",
+            x: [
+              "Troca de competência (Reitor) e retira a anuência do MEC. O Colégio de Dirigentes é órgão consultivo e nem aparece no art. 8º.",
+              "Troca de competência e fere o limite: o ajuste não pode prejudicar o mínimo do caput.",
+              "Correta. Redação do § 2º.",
+              "Troca de competência e inventa a redução das licenciaturas, o que também prejudicaria o índice do caput."
+            ]
+          },
+          {
+            q: "Conforme o § 1º do art. 8º da Lei nº 11.892/2008, o cumprimento dos percentuais de vagas previstos no caput deverá observar:",
+            o: [
+              "O conceito de aluno-equivalente, conforme regulamentação a ser expedida pelo Ministério da Educação.",
+              "O número de matrículas presenciais, excluídas as de cursos a distância.",
+              "O número de vagas ofertadas nos processos seletivos, conforme regulamentação do Conselho Superior.",
+              "O número de concluintes de cada curso ao final do exercício."
+            ],
+            c: 0,
+            e: "Guarde o nome do conceito (aluno-equivalente) e quem regulamenta (o MEC). A conta não é a contagem simples de vagas ou matrículas.",
+            x: [
+              "Correta. Redação do § 1º.",
+              "Inventa um critério e uma exclusão que a lei não prevê.",
+              "Troca o critério e a competência para regulamentar (é o MEC, não o Conselho Superior).",
+              "A lei não usa concluintes como base de cálculo."
+            ]
+          },
+          {
+            q: "Sobre os percentuais de vagas definidos no art. 8º da Lei nº 11.892/2008, analise as afirmativas.\nI. Os percentuais mínimos devem ser garantidos em cada exercício.\nII. O mínimo de 50% refere-se exclusivamente aos cursos técnicos de nível médio ofertados na forma integrada.\nIII. O mínimo de 20% destina-se ao previsto na alínea b do inciso VI do art. 7º, que trata dos cursos de licenciatura e dos programas especiais de formação pedagógica.\nEstá correto o que se afirma em:",
+            o: [
+              "I, apenas.",
+              "II e III, apenas.",
+              "I, II e III.",
+              "I e III, apenas."
+            ],
+            c: 3,
+            e: "A II é a pegadinha do 'integrado': os 50% são de toda a educação profissional técnica de nível médio do art. 7º, I. O integrado é a forma prioritária, não a única que conta.",
+            x: [
+              "Incompleta: a III também está correta.",
+              "A II está errada e falta a I, que está certa ('em cada exercício').",
+              "A II está errada, então não podem ser todas.",
+              "Correta. I ('em cada exercício') e III (remissão ao art. 7º, VI, b) reproduzem o caput."
+            ]
+          },
+          {
+            q: "Em determinado exercício, um Instituto Federal teve o equivalente a 10.000 vagas, calculadas pelo conceito de aluno-equivalente: 4.500 em educação profissional técnica de nível médio, 2.500 em licenciaturas e 3.000 nos demais cursos. À luz do art. 8º da Lei nº 11.892/2008, é correto afirmar que o Instituto:",
+            o: [
+              "Cumpriu os dois percentuais mínimos previstos na lei.",
+              "Descumpriu o mínimo destinado à educação profissional técnica de nível médio, embora tenha cumprido o mínimo destinado às licenciaturas.",
+              "Cumpriu o mínimo destinado à educação profissional técnica de nível médio, mas descumpriu o mínimo destinado às licenciaturas.",
+              "Agiu regularmente, pois o Conselho Superior, com anuência do MEC, pode reduzir o mínimo da educação profissional técnica de nível médio quando a demanda por ensino superior justificar."
+            ],
+            c: 1,
+            e: "Técnico: 4.500 de 10.000 = 45%, abaixo do mínimo de 50%. Licenciaturas: 2.500 de 10.000 = 25%, acima do mínimo de 20%. O ajuste do § 2º não pode prejudicar o índice do caput.",
+            x: [
+              "Errada: 45% fica abaixo do mínimo de 50%.",
+              "Correta. 45% no técnico (descumpre) e 25% nas licenciaturas (cumpre).",
+              "Inverte: quem ficou abaixo foi o técnico; as licenciaturas passaram do mínimo.",
+              "O § 2º permite ajustar a oferta de ensino superior, mas sem prejuízo do índice do caput. Não serve para reduzir os 50%."
+            ]
+          }
+        ]
       }
     ]
   }
