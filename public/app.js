@@ -140,6 +140,29 @@
   }
   var TODAS = questoesPedagogia();
 
+  // Questões de legislação (data/legislacao.js), com id "leg-<norma>-b<bloco>-<n>".
+  // Ficam fora do treino aleatório de pedagogia.
+  var IDS_LEG = {};      // norma -> [bloco b -> ids]
+  var TODAS_LEG = [];
+  function questoesLegislacao() {
+    var LEGIS = window.LEGIS || {};
+    window.BASE.legislacao.forEach(function (l) {
+      var norma = LEGIS[l.id];
+      IDS_LEG[l.id] = [];
+      if (!norma) return;
+      norma.blocos.forEach(function (b, k) {
+        var ids = [];
+        (b.questoes || []).forEach(function (q, j) {
+          var item = { id: "leg-" + l.id + "-b" + (k + 1) + "-" + (j + 1), q: q, leg: l.id, origem: l.titulo + " · " + b.t };
+          MAPA_Q[item.id] = item; TODAS_LEG.push(item); ids.push(item.id);
+        });
+        IDS_LEG[l.id].push(ids);
+      });
+    });
+  }
+  questoesLegislacao();
+  function idsNorma(id) { return (IDS_LEG[id] || []).reduce(function (a, b) { return a.concat(b); }, []); }
+
   // ---------- Pontuação ----------
   // Pontos de cada classificação (última tentativa da questão).
   var PONTOS = { solido: 100, fragil: 60, chute: 25, erro: 0, eliminou: 0, falsa: 0, branco: 0 };
@@ -281,6 +304,10 @@
       barra("Pedagogia · sólidas (certeza e acertou)", qs.cls.solido || 0, qs.total),
       barra("Pedagogia · acerto na última tentativa", qs.certasUltima, qs.respondidas, qs.respondidas ? pct(qs.certasUltima, qs.respondidas) + "% de " + qs.respondidas : "sem respostas"),
       barra("Legislação · normas estudadas", legEstudados, leg.length),
+      (function () {
+        var ql = statsQuiz(TODAS_LEG.map(function (x) { return x.id; }));
+        return barra("Legislação · questões respondidas", ql.respondidas, ql.total);
+      })(),
       h("p", { class: "muted small", text: "Informática: aguardando o mapa de tópicos." })
     ]);
     if (revisar) evol.appendChild(h("div", { class: "aviso small", style: "margin-top:8px" }, [revisar + " questão(ões) com falsa certeza ou com a correta eliminada. Comece a próxima sessão pelo treino aleatório, que puxa essas primeiro."]));
@@ -1059,25 +1086,35 @@
   }
 
   function renderLegislacao(corpo) {
-    corpo.appendChild(h("div", { class: "aviso" }, ["Questões de legislação entram na próxima versão. Por enquanto, use os cards para marcar o que já leu. Os links para o texto oficial estão na aba Documentos. Considere as alterações em vigor até a publicação do edital."]));
+    corpo.appendChild(h("div", { class: "aviso" }, ["Cada norma tem blocos de estudo, com 5 questões no estilo IF por bloco, no mesmo sistema de flags da pedagogia. Os blocos entram aqui conforme o estudo avança. Texto oficial na aba Documentos; vale a redação em vigor até a publicação do edital (28/09/2026)."]));
+    corpo.appendChild(legendaFlags());
     window.BASE.legislacao.forEach(function (l, i) {
       var status = estado.cards[l.id] || 0;
+      var blocos = ((window.LEGIS || {})[l.id] || {}).blocos || [];
       var det = h("details", { class: "card", "data-status": status, "data-card": "leg-" + l.id });
       det.addEventListener("toggle", aoAlternarCard(det, "leg-" + l.id));
       if (abertos["leg-" + l.id]) det.open = true;
       var tag = h("span", { class: "tag " + STATUS_TAG[status], text: STATUS[status] });
+      var tagPts = h("span");
+      function atualizaPts() { tagPts.innerHTML = ""; if (blocos.length) tagPts.appendChild(pilulaPontos(pontuar(idsNorma(l.id)))); }
+      atualizaPts();
       det.appendChild(h("summary", {}, [
         h("span", { class: "n", text: i + 1 }),
         h("div", {}, [h("div", { class: "obra", text: l.titulo }), h("div", { class: "autor", text: l.foco })]),
-        h("div", { class: "lado" }, [tag]),
+        h("div", { class: "lado" }, [tag, blocos.length ? h("span", { class: "tag", text: blocos.length + (blocos.length > 1 ? " blocos" : " bloco") }) : null, tagPts]),
         h("span", { class: "seta", "aria-hidden": "true", title: "Abrir ou recolher" })
       ]));
-      det.appendChild(h("div", { class: "card-corpo" }, [
+      var cc = h("div", { class: "card-corpo" }, [
         h("div", { class: "linha" }, [h("label", { class: "small muted" }, ["Status: "]), seletorStatus(l.id, function (v) {
           det.setAttribute("data-status", v); tag.className = "tag " + STATUS_TAG[v]; tag.textContent = STATUS[v];
-        })]),
-        h("p", { class: "muted small", text: "Questões: em breve." })
-      ]));
+        })])
+      ]);
+      if (!blocos.length) cc.appendChild(h("p", { class: "muted small", text: "Questões: entram quando o estudo desta norma começar." }));
+      blocos.forEach(function (b, k) {
+        cc.appendChild(h("div", { class: "secao-tit", text: b.t + (b.arts ? " (" + b.arts + ")" : "") }));
+        cc.appendChild(renderLista("leg:" + l.id + ":" + k, IDS_LEG[l.id][k], false, atualizaPts));
+      });
+      det.appendChild(cc);
       corpo.appendChild(det);
     });
   }
@@ -1108,7 +1145,7 @@
       janelaExp.addEventListener("click", function (ev) { if (ev.target === janelaExp) janelaExp.close(); });
       document.body.appendChild(janelaExp);
     }
-    var selAutor = h("select", {}, [h("option", { value: "", text: "Todos os autores" })].concat(
+    var selAutor = h("select", {}, [h("option", { value: "", text: "Tudo (pedagogia e legislação)" }), h("option", { value: "leg", text: "Só legislação" })].concat(
       window.PEDAGOGIA.slice().sort(function (a, b) { return a.ordem - b.ordem; }).map(function (c) { return h("option", { value: c.id, text: c.curto || nomeAutor(c) }); })));
     var selTent = h("select", {}, [h("option", { value: "ultima", text: "Só a última tentativa de cada lista" }), h("option", { value: "todas", text: "Todas as tentativas" })]);
     var selQ = h("select", {}, [h("option", { value: "todas", text: "Todas as questões" }), h("option", { value: "problemas", text: "Só as que não foram certeza e acerto" })]);
@@ -1143,7 +1180,7 @@
       h("h3", { class: "jan-tit", text: "Texto para o Claude avaliar" }),
       h("p", { class: "small", style: "margin:0 0 10px", text: "Gera um texto com as questões das listas finalizadas, as suas flags em cada alternativa, a resposta, o gabarito, a classificação e o raciocínio anotado. Copie e cole na conversa." }),
       h("div", { class: "form exp-form" }, [
-        h("label", {}, ["Autor", selAutor]), h("label", {}, ["Tentativas", selTent]),
+        h("label", {}, ["Conteúdo", selAutor]), h("label", {}, ["Tentativas", selTent]),
         h("label", {}, ["Questões", selQ]), h("label", {}, ["Formato", selFmt])
       ]),
       saida, info,
@@ -1164,11 +1201,16 @@
     L.push("Flags por alternativa (ordem A B C D): E=Excluída, T=Talvez, A=Acho que é, C=Certeza, -=sem flag. Asterisco = escolhida no desempate.");
     L.push("Domínio 0-100 pela última tentativa de cada questão: certeza e acertou=100, acertou com dúvida=60, chute=25, erro=0.");
     L.push("");
-    var cards = window.PEDAGOGIA.slice().sort(function (a, b) { return a.ordem - b.ordem; }).filter(function (c) { return !op.autor || c.id === op.autor; });
+    var cards = op.autor === "leg" ? [] : window.PEDAGOGIA.slice().sort(function (a, b) { return a.ordem - b.ordem; }).filter(function (c) { return !op.autor || c.id === op.autor; });
+    var normas = (!op.autor || op.autor === "leg") ? window.BASE.legislacao.filter(function (l) { return idsNorma(l.id).length; }) : [];
     L.push("RESUMO");
     cards.forEach(function (c) {
       var p = pontuar(IDS_AUTOR[c.id]);
       L.push("- " + (c.curto || nomeAutor(c)) + ": domínio " + (p.resp ? p.dominio : "–") + " · " + p.resp + "/" + p.total + " questões feitas" + (p.alertas ? " · " + p.alertas + " alerta(s)" : ""));
+    });
+    normas.forEach(function (l) {
+      var p = pontuar(idsNorma(l.id));
+      L.push("- " + l.titulo + ": domínio " + (p.resp ? p.dominio : "–") + " · " + p.resp + "/" + p.total + " questões feitas" + (p.alertas ? " · " + p.alertas + " alerta(s)" : ""));
     });
     L.push("");
 
@@ -1218,12 +1260,21 @@
       c.conceitos.forEach(function (nome, i) { bloco("Conceito: " + nome, "conc:" + c.id + ":" + i); });
       if (L.length === cab) L.splice(antes, L.length - antes);
     });
-    var doAutor = op.autor ? function (id) { return MAPA_Q[id].card.id === op.autor; } : null;
+    normas.forEach(function (l) {
+      var antes = L.length;
+      L.push("=== " + l.titulo + " ===");
+      var cab = L.length;
+      (window.LEGIS[l.id].blocos || []).forEach(function (b, k) { bloco(b.t, "leg:" + l.id + ":" + k); });
+      if (L.length === cab) L.splice(antes, L.length - antes);
+    });
+    var doAutor = op.autor && op.autor !== "leg" ? function (id) { return MAPA_Q[id].card.id === op.autor; } : null;
+    if (op.autor !== "leg") {
     var antesT = L.length;
     L.push("=== Treinos aleatórios ===");
     var cabT = L.length;
     bloco("Treino", "treino", doAutor);
     if (L.length === cabT) L.splice(antesT, L.length - antesT);
+    }
     if (!nListas) L.push("Nenhuma lista finalizada com esses filtros.");
     var emCurso = Object.keys(estado.rasc).length;
     if (emCurso) L.push("(Há " + emCurso + " lista(s) em andamento, ainda não finalizadas, que não entram aqui.)");

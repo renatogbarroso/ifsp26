@@ -2,7 +2,7 @@
 // Para mudar uma data ou link, edite só este arquivo.
 
 window.BASE = {
-  versao: "1.7",
+  versao: "1.8",
   vaga: "Informática · campus Boituva · 1 vaga AC · 40h DE",
 
   // Datas no formato AAAA-MM-DD. "marco: true" vira contador no painel.
@@ -71,7 +71,7 @@ window.BASE = {
     { n: 6, t: "Educação para as relações étnico-raciais" }
   ],
 
-  // Cards de legislação ainda sem questões (próxima versão).
+  // Normas de legislação. As questões de cada norma ficam em legislacao.js.
   legislacao: [
     { id: "cf88", titulo: "Constituição Federal de 1988", foco: "Administração pública e servidores; educação, ciência, tecnologia e inovação; família, criança, adolescente, jovem e idoso." },
     { id: "eca", titulo: "Lei 8.069/1990 – ECA", foco: "Disposições gerais e artigos selecionados pelo edital." },

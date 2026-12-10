@@ -1,0 +1,102 @@
+// Questões de Legislação, organizadas por norma e por bloco de estudo.
+// LEGIS[id da norma em base.js] = { blocos: [ { t: título, arts: artigos cobertos, questoes: [...] } ] }
+// Formato da questão igual ao de pedagogia.js: q, o (A-D), c (índice da correta, 0 = A), e (comentário), x (explicação por alternativa).
+// Texto vigente até a publicação do edital (28/09/2026). Confira sempre no Planalto.
+
+window.LEGIS = {
+  l11892: {
+    blocos: [
+      {
+        t: "Bloco 1 · A rede e o que é um Instituto Federal",
+        arts: "arts. 1º e 2º",
+        questoes: [
+          {
+            q: "De acordo com a Lei nº 11.892/2008, em sua redação vigente, assinale a alternativa correta.",
+            o: [
+              "Integram a Rede Federal de Educação Profissional, Científica e Tecnológica os Institutos Federais, a UTFPR, os CEFETs do Rio de Janeiro e de Minas Gerais, as Escolas Técnicas Vinculadas às Universidades Federais e o Colégio Pedro II.",
+              "Os Institutos Federais são equiparados às universidades federais para todos os efeitos legais, inclusive quanto à sua organização acadêmica.",
+              "Os Institutos Federais são instituições de educação superior, básica e profissional, pluricurriculares e multicampi, e têm autonomia para criar e extinguir cursos nos limites de sua área de atuação territorial.",
+              "Como acreditadores e certificadores de competências profissionais, os Institutos Federais podem registrar os diplomas dos cursos que oferecem independentemente de autorização do Conselho Superior."
+            ],
+            c: 2,
+            e: "A alternativa C junta o conceito do art. 2º (caput) com a autonomia do § 3º, sem mudar nada. As outras usam texto revogado (A), generalização (B) ou mistura de parágrafos (D).",
+            x: [
+              "Texto antigo. A Lei 15.521/2026 (DOU de 25/09/2026) transformou o CEFET-MG e o CEFET-RJ em universidades (UFCI/MG e UFCI/RJ) e revogou o inciso III do art. 1º. A rede hoje: IFs, UTFPR, Escolas Técnicas Vinculadas e Colégio Pedro II.",
+              "Generalização. O § 1º do art. 2º equipara os IFs às universidades federais só para regulação, avaliação e supervisão das instituições e dos cursos de educação superior.",
+              "Correta. Caput do art. 2º (superior, básica e profissional; pluricurriculares e multicampi) e § 3º (criar e extinguir cursos nos limites da área de atuação territorial).",
+              "Mistura o § 2º (acreditação e certificação de competências) com o § 3º, e tira a condição: o registro de diplomas depende de autorização do Conselho Superior."
+            ]
+          },
+          {
+            q: "Segundo o art. 1º da Lei nº 11.892/2008, com a redação dada pela Lei nº 15.521/2026, quanto à natureza jurídica das instituições da Rede Federal, é correto afirmar que:",
+            o: [
+              "Os Institutos Federais, a UTFPR e o Colégio Pedro II têm natureza jurídica de autarquia, enquanto as Escolas Técnicas Vinculadas pertencem à estrutura organizacional das universidades federais.",
+              "Todas as instituições da Rede Federal, inclusive as Escolas Técnicas Vinculadas às Universidades Federais, têm natureza jurídica de autarquia.",
+              "Os Institutos Federais são fundações públicas de direito privado, com autonomia administrativa, patrimonial, financeira, didático-pedagógica e disciplinar.",
+              "Os Institutos Federais são autarquias com autonomia administrativa e didático-pedagógica, mas dependem do Ministério da Educação para a gestão patrimonial e financeira."
+            ],
+            c: 0,
+            e: "O parágrafo único do art. 1º dá natureza de autarquia só aos incisos I (IFs), II (UTFPR) e V (Colégio Pedro II). As Escolas Técnicas Vinculadas (inciso IV) não são autarquias: fazem parte das universidades (art. 4º).",
+            x: [
+              "Correta. Incisos I, II e V são autarquias. As Escolas Técnicas Vinculadas são estabelecimentos de ensino da estrutura organizacional das universidades federais (art. 4º).",
+              "Generalização com \"todas\". As Escolas Técnicas Vinculadas não têm personalidade jurídica própria: são parte da universidade a que pertencem.",
+              "Troca de natureza jurídica. Os IFs são autarquias, não fundações. A lista de autonomias está certa, e é isso que torna a alternativa traiçoeira.",
+              "Corta a lista de autonomias. São cinco: administrativa, patrimonial, financeira, didático-pedagógica e disciplinar."
+            ]
+          },
+          {
+            q: "Conforme o § 1º do art. 2º da Lei nº 11.892/2008, os Institutos Federais são equiparados às universidades federais:",
+            o: [
+              "Para todos os efeitos legais, inclusive para a escolha de reitores e a organização da carreira docente.",
+              "Somente para a oferta de cursos de pós-graduação stricto sensu.",
+              "Para fins de autonomia universitária plena, nos termos do art. 207 da Constituição Federal.",
+              "Para efeito da incidência das disposições que regem a regulação, a avaliação e a supervisão das instituições e dos cursos de educação superior."
+            ],
+            c: 3,
+            e: "A equiparação é restrita: regulação, avaliação e supervisão da educação superior. Os IFs não são universidades e não recebem tudo o que vale para elas.",
+            x: [
+              "Generalização. A equiparação não é para todos os efeitos. A carreira docente do IF é a EBTT (Lei 12.772), diferente do Magistério Superior, e a escolha de reitor segue regra própria (art. 12 da Lei 11.892).",
+              "Restringe demais e muda o objeto. A lei não fala em pós-graduação; fala em regulação, avaliação e supervisão de toda a educação superior.",
+              "O art. 207 da CF trata da autonomia das universidades, e a Lei 11.892 não estende essa autonomia aos IFs. A autonomia dos IFs para cursos tem limites próprios (§ 3º).",
+              "Correta. É a redação literal do § 1º."
+            ]
+          },
+          {
+            q: "Nos termos do § 2º do art. 2º da Lei nº 11.892/2008, no âmbito de sua atuação, os Institutos Federais exercerão o papel de instituições:",
+            o: [
+              "Reguladoras e fiscalizadoras do exercício profissional dos egressos da educação profissional e tecnológica.",
+              "Acreditadoras e certificadoras de competências profissionais.",
+              "Responsáveis pelo Reconhecimento de Saberes e Competências (RSC) dos seus docentes, para fins de Retribuição por Titulação.",
+              "Supervisoras das escolas técnicas estaduais e municipais situadas em sua área de atuação territorial."
+            ],
+            c: 1,
+            e: "O § 2º permite ao IF certificar o que o trabalhador sabe, mesmo que tenha aprendido fora da escola. Fiscalizar profissões é papel dos conselhos profissionais; o RSC do professor está em outra lei.",
+            x: [
+              "Fiscalizar o exercício profissional é papel dos conselhos de classe (CREA, COREN etc.), não dos IFs.",
+              "Correta. Redação literal do § 2º: acreditadoras e certificadoras de competências profissionais.",
+              "Confusão de normas. O RSC existe, mas está na Lei 12.772/2012 (carreira EBTT) e vale para o professor. O § 2º trata da certificação de competências dos trabalhadores em geral.",
+              "Invenção. A Lei 11.892 não dá aos IFs nenhuma supervisão sobre redes estaduais ou municipais. Essa supervisão cabe aos sistemas de ensino de cada ente (LDB)."
+            ]
+          },
+          {
+            q: "Sobre a autonomia dos Institutos Federais prevista no § 3º do art. 2º da Lei nº 11.892/2008, analise as afirmativas.\nI. Os Institutos Federais têm autonomia para criar e extinguir cursos, nos limites de sua área de atuação territorial.\nII. Os Institutos Federais podem registrar diplomas dos cursos por eles oferecidos, mediante autorização do Ministério da Educação.\nIII. Na oferta de cursos a distância, aplica-se a legislação específica.\nEstá correto o que se afirma em:",
+            o: [
+              "I, apenas.",
+              "I e III, apenas.",
+              "II e III, apenas.",
+              "I, II e III."
+            ],
+            c: 1,
+            e: "No § 3º, a autorização para registrar diplomas vem do Conselho Superior do próprio IF, e não do MEC. A afirmativa II troca a competência; I e III estão certas.",
+            x: [
+              "Incompleta. A III também está correta: o § 3º manda aplicar a legislação específica aos cursos a distância.",
+              "Correta. I (criar e extinguir cursos nos limites territoriais) e III (EaD segue legislação específica) reproduzem o § 3º.",
+              "A II está errada: troca o Conselho Superior pelo MEC. E deixa de fora a I, que está certa.",
+              "A II está errada (troca de competência), então não pode ser \"todas\"."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+};
