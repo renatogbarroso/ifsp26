@@ -555,6 +555,97 @@ window.LEGIS = {
             ]
           }
         ]
+      },
+      {
+        t: "Bloco 3 · Remuneração, RT e RSC",
+        arts: "arts. 16 a 19",
+        questoes: [
+          {
+            q: "De acordo com o art. 18 da Lei nº 12.772/2012, quanto ao Reconhecimento de Saberes e Competências (RSC) na carreira EBTT, é correto afirmar que:",
+            o: [
+              "O diploma de graduação somado ao RSC-I equivale à titulação de mestre.",
+              "O certificado de especialização somado ao RSC-II equivale à titulação de doutor.",
+              "A titulação de mestre somada ao RSC-III equivale à de doutor, para fins de percepção da RT e de promoção à Classe Titular.",
+              "O certificado de pós-graduação lato sensu somado ao RSC-II equivale à titulação de mestre, exclusivamente para fins de percepção da Retribuição por Titulação."
+            ],
+            c: 3,
+            e: "Escada do RSC (sempre um degrau acima, só para RT): graduação + RSC-I = especialização; lato sensu + RSC-II = mestrado; mestrado + RSC-III = doutorado.",
+            x: [
+              "Pula um degrau: graduação + RSC-I equivale a especialização.",
+              "Pula um degrau: lato sensu + RSC-II equivale a mestrado.",
+              "A equivalência vale só para RT. O art. 19 proíbe usar o RSC para cumprir requisito de promoção.",
+              "Correta. Art. 18, § 2º, II."
+            ]
+          },
+          {
+            q: "Conforme o art. 16 da Lei nº 12.772/2012, a remuneração dos docentes do Plano de Carreiras e Cargos de Magistério Federal é composta de:",
+            o: [
+              "Vencimento Básico e Gratificação de Desempenho de Atividade Docente.",
+              "Vencimento Básico e Retribuição por Titulação.",
+              "Subsídio fixado em parcela única, vedado o acréscimo de gratificações.",
+              "Vencimento Básico, Retribuição por Titulação e Gratificação de Dedicação Exclusiva, paga como parcela autônoma."
+            ],
+            c: 1,
+            e: "Duas parcelas: VB (Anexo III) e RT (art. 17, Anexo IV). O regime de trabalho (20h, 40h, DE) se reflete nas tabelas de valores, e não numa gratificação à parte.",
+            x: [
+              "Não há gratificação de desempenho na estrutura do art. 16.",
+              "Correta. Art. 16, incisos I e II.",
+              "Docente federal não recebe por subsídio; recebe VB + RT.",
+              "Inventa uma gratificação autônoma de DE. A DE aparece nos valores das tabelas, conforme o regime."
+            ]
+          },
+          {
+            q: "Sobre a Retribuição por Titulação (RT), prevista no art. 17 da Lei nº 12.772/2012, assinale a alternativa correta.",
+            o: [
+              "É devida de acordo com a carreira, o cargo, a classe, o nível e a titulação comprovada, e os valores referentes a titulações diferentes não são cumulativos.",
+              "É cumulativa: o docente com mestrado e doutorado recebe a soma das duas retribuições.",
+              "Não integra, em nenhuma hipótese, os proventos de aposentadoria e as pensões.",
+              "Tem valor único para cada titulação, independentemente da classe e do nível do docente."
+            ],
+            c: 0,
+            e: "RT: varia por carreira, cargo, classe, nível e titulação; não acumula (vale a maior); entra nos proventos se o título foi obtido antes da aposentadoria.",
+            x: [
+              "Correta. Art. 17, caput e § 2º.",
+              "Contraria o § 2º: as RTs não são cumulativas.",
+              "Contraria o § 1º: a RT entra no cálculo de proventos e pensões, se o título foi obtido antes da inativação.",
+              "A RT também varia com a classe e o nível."
+            ]
+          },
+          {
+            q: "Sobre o Reconhecimento de Saberes e Competências (RSC) na Lei nº 12.772/2012, analise as afirmativas.\nI. O RSC é concedido pela instituição federal de ensino, em três níveis: RSC-I, RSC-II e RSC-III.\nII. O RSC está previsto para a carreira EBTT, e não para a Carreira de Magistério Superior.\nIII. O RSC pode ser utilizado para equiparar titulação e cumprir os requisitos de promoção à Classe Titular.\nEstá correto o que se afirma em:",
+            o: [
+              "I, apenas.",
+              "II e III, apenas.",
+              "I e II, apenas.",
+              "I, II e III."
+            ],
+            c: 2,
+            e: "O art. 19 é taxativo: em nenhuma hipótese o RSC serve para cumprir requisito de promoção. E o RSC dos docentes é exclusivo do EBTT (o RSC dos técnico-administrativos é outra coisa, criado pela Lei 15.367/2026 na Lei 11.091).",
+            x: [
+              "Incompleta: a II também está correta.",
+              "A III está errada (art. 19) e falta a I.",
+              "Correta. I e II reproduzem o art. 18.",
+              "A III está errada, então não podem ser todas."
+            ]
+          },
+          {
+            q: "Um professor EBTT possui graduação e um MBA (pós-graduação lato sensu) e obteve o RSC-II. À luz da Lei nº 12.772/2012, ele:",
+            o: [
+              "Receberá a RT correspondente à especialização, pois o RSC-II exige título de mestre.",
+              "Receberá a RT correspondente ao mestrado.",
+              "Receberá a RT correspondente ao doutorado.",
+              "Receberá a RT correspondente ao mestrado e poderá usar essa equivalência para cumprir requisitos de promoção."
+            ],
+            c: 1,
+            e: "Lato sensu + RSC-II = mestrado, só para RT. Para RT de doutorado, precisaria do mestrado + RSC-III.",
+            x: [
+              "Erra o requisito: quem exige mestrado é o RSC-III. Para o RSC-II, a base é o lato sensu.",
+              "Correta. Art. 18, § 2º, II.",
+              "Pula um degrau: doutorado só com mestrado + RSC-III.",
+              "A equivalência não serve para promoção (art. 19)."
+            ]
+          }
+        ]
       }
     ]
   }
