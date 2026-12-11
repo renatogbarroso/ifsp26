@@ -464,6 +464,97 @@ window.LEGIS = {
             ]
           }
         ]
+      },
+      {
+        t: "Bloco 2 · Progressão e promoção",
+        arts: "art. 14, com as Leis 15.141/2025 e 15.367/2026",
+        questoes: [
+          {
+            q: "Conforme o art. 14, § 3º, da Lei nº 12.772/2012, em sua redação vigente, constitui critério de promoção na Carreira de Magistério do Ensino Básico, Técnico e Tecnológico:",
+            o: [
+              "Para a Classe B, o interstício mínimo de 24 meses no último nível da classe anterior e a obtenção do título de mestre.",
+              "Para a Classe C, o interstício mínimo de 24 meses no último nível da classe anterior, a aprovação em avaliação de desempenho e a obtenção do título de doutor.",
+              "Para a Classe B, o interstício mínimo de 36 meses no último nível da classe anterior e a aprovação em processo de avaliação de desempenho.",
+              "Para a Classe Titular, o interstício mínimo de 36 meses no último nível da Classe C e a aprovação em avaliação de desempenho, dispensado o doutorado para quem possuir RSC-III."
+            ],
+            c: 2,
+            e: "Promoções no EBTT: para B, 36 meses + avaliação; para C, 24 meses + avaliação; para Titular, 24 meses + doutorado + avaliação + memorial ou tese. Doutorado só aparece na promoção para Titular.",
+            x: [
+              "Troca o prazo (são 36 meses para B) e inventa a exigência de mestrado.",
+              "Mistura com o Magistério Superior, em que a promoção para Associado (Classe C) exige doutorado. No EBTT, a Classe C exige só 24 meses e avaliação.",
+              "Correta. Art. 14, § 3º, I, na redação da Lei 15.141/2025.",
+              "Para Titular o interstício é de 24 meses, e o RSC não serve para cumprir requisito de promoção (art. 19)."
+            ]
+          },
+          {
+            q: "Nos termos do art. 14 da Lei nº 12.772/2012, a progressão na Carreira de Magistério do Ensino Básico, Técnico e Tecnológico:",
+            o: [
+              "É a passagem para o nível de vencimento imediatamente superior dentro de uma mesma classe e exige o interstício de 24 meses de efetivo exercício em cada nível e a aprovação em avaliação de desempenho individual.",
+              "É a passagem de uma classe para outra subsequente e exige o interstício de 24 meses no último nível da classe anterior.",
+              "É a passagem para o nível imediatamente superior dentro da mesma classe e exige o interstício de 18 meses de efetivo exercício em cada nível.",
+              "Ocorre automaticamente pelo decurso do tempo, independentemente de avaliação de desempenho."
+            ],
+            c: 0,
+            e: "Progressão = dentro da classe (nível para nível). Promoção = de uma classe para a seguinte. Progressão: 24 meses em cada nível + avaliação.",
+            x: [
+              "Correta. Art. 14, §§ 1º e 2º.",
+              "Essa é a definição de promoção, não de progressão.",
+              "Troca o prazo: são 24 meses.",
+              "Não existe progressão automática: a avaliação de desempenho é requisito."
+            ]
+          },
+          {
+            q: "Segundo o art. 14, § 3º, inciso III, da Lei nº 12.772/2012, com a redação dada pela Lei nº 15.367/2026, a promoção para a Classe Titular da carreira EBTT exige, além do interstício mínimo de 24 meses no último nível da classe anterior:",
+            o: [
+              "Título de mestre acompanhado de RSC-III, que equivale ao doutorado para todos os fins.",
+              "Título de doutor e aprovação em avaliação de desempenho, dispensada a apresentação de memorial.",
+              "Aprovação em avaliação de desempenho conduzida por comissão composta majoritariamente por docentes da própria instituição.",
+              "Título de doutor, aprovação em processo de avaliação de desempenho e aprovação de memorial ou defesa de tese acadêmica inédita."
+            ],
+            c: 3,
+            e: "Titular: 24 meses + doutorado + avaliação + memorial ou tese inédita, com comissão de pelo menos 75% de membros externos (§ 5º). O RSC-III equivale ao doutorado só para a RT, nunca para promoção.",
+            x: [
+              "O RSC vale só para a Retribuição por Titulação. O art. 19 proíbe usá-lo para cumprir requisito de promoção.",
+              "Remove o memorial ou a tese, que são exigidos.",
+              "Inverte a regra: a comissão tem no mínimo 75% de membros externos à instituição.",
+              "Correta. Art. 14, § 3º, III."
+            ]
+          },
+          {
+            q: "Sobre o desenvolvimento na Carreira de Magistério do Ensino Básico, Técnico e Tecnológico (art. 14 da Lei nº 12.772/2012), analise as afirmativas.\nI. A promoção para a Classe C exige a obtenção do título de doutor.\nII. Os cursos de mestrado e doutorado, para os fins da carreira, somente serão considerados se credenciados pelo Conselho Nacional de Educação e, quando realizados no exterior, revalidados por instituição nacional competente.\nIII. O processo de avaliação para acesso à Classe Titular será realizado por comissão especial composta por, no mínimo, 75% de profissionais externos à instituição.\nEstá correto o que se afirma em:",
+            o: [
+              "I, apenas.",
+              "II e III, apenas.",
+              "I e II, apenas.",
+              "I, II e III."
+            ],
+            c: 1,
+            e: "A I é a pegadinha da carreira vizinha: no Magistério Superior, virar Associado (Classe C) exige doutorado; no EBTT, não.",
+            x: [
+              "A I está errada (regra do Magistério Superior, não do EBTT).",
+              "Correta. II é o § 6º e III é o § 5º do art. 14.",
+              "A I está errada e falta a III.",
+              "A I está errada, então não podem ser todas."
+            ]
+          },
+          {
+            q: "Considere um docente que ingressou na carreira EBTT na estrutura vigente, obteve o doutorado logo no início e foi aprovado em todas as avaliações nos prazos mínimos. Pelos interstícios da Lei nº 12.772/2012 (Classe A com nível único; Classes B e C com quatro níveis cada), ele poderá chegar à Classe Titular, no mínimo, após:",
+            o: [
+              "13 anos.",
+              "16 anos.",
+              "19 anos.",
+              "21 anos."
+            ],
+            c: 2,
+            e: "Conta: 36 meses na Classe A + 4 níveis × 24 meses na Classe B + 4 níveis × 24 meses na Classe C = 36 + 96 + 96 = 228 meses = 19 anos. Repare que os primeiros 3 anos coincidem com o estágio probatório.",
+            x: [
+              "Curto demais: só a Classe A e a Classe B já somam 11 anos (36 + 96 meses).",
+              "Esquece parte dos interstícios. Refaça: 3 anos (A) + 8 anos (B) + 8 anos (C).",
+              "Correta. 3 + 8 + 8 = 19 anos.",
+              "Soma interstícios a mais. A Classe A tem nível único, com 36 meses."
+            ]
+          }
+        ]
       }
     ]
   }
