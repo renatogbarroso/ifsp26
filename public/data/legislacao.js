@@ -646,6 +646,97 @@ window.LEGIS = {
             ]
           }
         ]
+      },
+      {
+        t: "Bloco 4 · Regimes de trabalho e dedicação exclusiva",
+        arts: "arts. 20 a 22",
+        questoes: [
+          {
+            q: "Quanto aos regimes de trabalho dos professores das instituições federais de ensino, previstos no art. 20 da Lei nº 12.772/2012, é correto afirmar que:",
+            o: [
+              "São submetidos a 40 horas semanais em tempo integral com dedicação exclusiva ou a 20 horas semanais em tempo parcial, admitindo-se, excepcionalmente, 40 horas sem dedicação exclusiva, em dois turnos diários completos, para áreas com características específicas, mediante aprovação do órgão colegiado superior competente.",
+              "Há três regimes ordinários (20 horas, 40 horas e dedicação exclusiva), cuja escolha cabe livremente ao docente no momento da posse.",
+              "O regime de 40 horas sem dedicação exclusiva é excepcional e depende de autorização do Ministério da Educação.",
+              "O regime de dedicação exclusiva corresponde a 44 horas semanais, distribuídas em três turnos."
+            ],
+            c: 0,
+            e: "Regra: DE (40h) ou 20h. Exceção: 40h sem DE, em dois turnos completos, para áreas específicas, aprovada pelo colegiado superior da própria instituição.",
+            x: [
+              "Correta. Art. 20, caput e § 1º.",
+              "Os regimes ordinários são dois; o de 40h sem DE é excepcional e depende de aprovação institucional, não de escolha livre.",
+              "Troca a competência: quem aprova é o órgão colegiado superior da IFE, não o MEC.",
+              "Inventa carga e turnos: a DE é de 40 horas semanais."
+            ]
+          },
+          {
+            q: "Em relação às atividades remuneradas admitidas no regime de dedicação exclusiva, a Lei nº 12.772/2012 estabelece que:",
+            o: [
+              "A participação em projetos institucionais e em colaboração esporádica de natureza científica ou tecnológica não pode exceder 120 horas anuais.",
+              "A participação remunerada em palestras e conferências não tem limite de horas, desde que fora do horário de trabalho.",
+              "Considera-se esporádica a participação remunerada em palestras e conferências que não exceda 30 horas semanais.",
+              "Considera-se esporádica a participação remunerada em palestras, conferências e atividades artísticas ou culturais que não exceda 30 horas anuais, e as atividades em projetos institucionais e de colaboração esporádica não podem exceder 8 horas semanais ou 416 horas anuais."
+            ],
+            c: 3,
+            e: "Dois limites: palestras (inciso VIII) até 30 horas por ANO (§ 1º); projetos e colaboração (incisos XI e XII) até 8 horas por semana ou 416 por ano (§ 4º).",
+            x: [
+              "Limite antigo. A Lei 13.243/2016 trocou as 120 horas por 8 horas semanais ou 416 anuais.",
+              "Existe limite: 30 horas anuais (§ 1º).",
+              "Troca 'anuais' por 'semanais'.",
+              "Correta. Art. 21, §§ 1º e 4º."
+            ]
+          },
+          {
+            q: "Assinale a alternativa que NÃO corresponde a uma percepção admitida pelo art. 21 da Lei nº 12.772/2012 para o professor em regime de dedicação exclusiva.",
+            o: [
+              "Gratificação por Encargo de Curso ou Concurso.",
+              "Direitos autorais ou direitos de propriedade intelectual.",
+              "Remuneração por aulas ministradas regularmente em instituição privada de ensino superior, em horário que não coincida com o da instituição federal.",
+              "Bolsa de pesquisa paga por agência oficial de fomento."
+            ],
+            c: 2,
+            e: "A DE impede outra atividade remunerada, pública ou privada, salvo as exceções do art. 21. Dar aulas regularmente em outra instituição não está entre elas, seja qual for o horário.",
+            x: [
+              "Admitida: art. 21, IX.",
+              "Admitidos: art. 21, VI.",
+              "Correta (é a que NÃO é admitida). Vínculo regular remunerado é vedado pelo art. 20, § 2º, mesmo fora do horário.",
+              "Admitida: art. 21, III."
+            ]
+          },
+          {
+            q: "De acordo com o art. 20, § 4º, da Lei nº 12.772/2012, o professor em regime de dedicação exclusiva, desde que não ocupe cargo em comissão ou função de confiança:",
+            o: [
+              "Está proibido, em qualquer hipótese, de participar de fundações de apoio.",
+              "Poderá participar dos órgãos de direção de fundação de apoio, sendo vedada qualquer remuneração por ela paga.",
+              "Poderá participar dos órgãos de direção de fundação de apoio, com remuneração paga pela fundação.",
+              "Poderá ocupar o cargo de dirigente máximo de fundação de apoio, independentemente de deliberação do Conselho Superior."
+            ],
+            c: 1,
+            e: "Na fundação de apoio: participar da direção, sim, mas sem remuneração; ser dirigente máximo, só com deliberação do Conselho Superior.",
+            x: [
+              "A lei permite expressamente, com condições.",
+              "Correta. Art. 20, § 4º, I.",
+              "Inverte a condição: é vedada a remuneração pela fundação.",
+              "Tira a condição: precisa de deliberação do Conselho Superior (§ 4º, II)."
+            ]
+          },
+          {
+            q: "Sobre os regimes de trabalho na Lei nº 12.772/2012, analise as afirmativas.\nI. É vedada a mudança de regime de trabalho ao docente em estágio probatório.\nII. Os docentes em regime de 20 horas poderão ser temporariamente vinculados ao regime de 40 horas sem dedicação exclusiva para ocupar cargo de direção, função gratificada ou coordenação de curso, entre outras hipóteses.\nIII. No caso de afastamento com percepção de vencimentos, a mudança de regime somente será autorizada após decorrido prazo igual ao do afastamento.\nEstá correto o que se afirma em:",
+            o: [
+              "I, apenas.",
+              "I e II, apenas.",
+              "I, II e III.",
+              "II e III, apenas."
+            ],
+            c: 3,
+            e: "A I é texto revogado: o art. 22, § 2º, que vedava mudança de regime no estágio probatório, foi revogado pela Lei 13.325/2016.",
+            x: [
+              "A I está revogada.",
+              "A I está revogada e falta a III.",
+              "A I está revogada, então não podem ser todas.",
+              "Correta. II é o art. 20, § 3º, e III é o art. 22, § 3º."
+            ]
+          }
+        ]
       }
     ]
   }
