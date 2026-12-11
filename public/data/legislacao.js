@@ -371,5 +371,100 @@ window.LEGIS = {
         ]
       }
     ]
+  },
+  l12772: {
+    blocos: [
+      {
+        t: "Bloco 1 · Estrutura da carreira e ingresso",
+        arts: "arts. 1º, 10 e 11, com a Lei 15.141/2025",
+        questoes: [
+          {
+            q: "De acordo com a Lei nº 12.772/2012, em sua redação vigente, a Carreira de Magistério do Ensino Básico, Técnico e Tecnológico:",
+            o: [
+              "É estruturada nas classes D I, D II, D III, D IV e Titular, com ingresso no nível 1 da Classe D I.",
+              "É estruturada nas classes A, B, C e Titular, e o ingresso ocorre sempre no primeiro nível da classe inicial, mediante aprovação em concurso público de provas ou de provas e títulos.",
+              "É estruturada nas classes A, B, C e D, e o ingresso pode ocorrer em qualquer classe, conforme a titulação do candidato aprovado.",
+              "É estruturada nas classes A, B, C e Titular, e o candidato com título de doutor ingressa diretamente na Classe B."
+            ],
+            c: 1,
+            e: "A Lei 15.141/2025 trocou as classes D I a D IV pelas classes A, B, C e Titular. O que não mudou: o ingresso é sempre no primeiro nível da classe inicial, qualquer que seja a titulação.",
+            x: [
+              "Estrutura antiga, anterior à Lei 15.141/2025.",
+              "Correta. Art. 1º, § 3º, e art. 10, na redação da Lei 15.141/2025.",
+              "Duas trocas: 'D' é a última classe do Magistério Superior, não do EBTT, e não existe ingresso por titulação.",
+              "Não existe ingresso acelerado por titulação. O doutorado conta para a RT (remuneração) e é exigido para chegar a Titular, mas a entrada é sempre na classe inicial."
+            ]
+          },
+          {
+            q: "Sobre o cargo isolado de Professor Titular-Livre do Ensino Básico, Técnico e Tecnológico, previsto na Lei nº 12.772/2012, é correto afirmar que:",
+            o: [
+              "Corresponde à última classe da carreira EBTT, alcançada por promoção a partir da Classe C.",
+              "Exige título de doutor e, no mínimo, 5 anos de experiência na área de conhecimento exigida no concurso.",
+              "Seu concurso é avaliado por comissão composta majoritariamente por membros da própria instituição.",
+              "É provido por concurso que exige título de doutor e 10 anos de experiência ou de obtenção do título de doutor, ambos na área de conhecimento exigida no concurso."
+            ],
+            c: 3,
+            e: "Não confunda a Classe Titular (topo da carreira, alcançado por promoção) com o cargo isolado de Titular-Livre (concurso próprio, doutor + 10 anos, banca com pelo menos 75% de membros externos).",
+            x: [
+              "Confunde o cargo isolado com a Classe Titular da carreira. O Titular-Livre é cargo à parte, com concurso próprio.",
+              "Troca o prazo: são 10 anos, não 5.",
+              "Inverte a regra: a comissão deve ter pelo menos 75% de membros externos à instituição.",
+              "Correta. Art. 11 da Lei 12.772."
+            ]
+          },
+          {
+            q: "Para o ingresso no cargo de Professor do Ensino Básico, Técnico e Tecnológico, a Lei nº 12.772/2012 exige, no concurso público:",
+            o: [
+              "Diploma de curso superior em nível de graduação.",
+              "Título de mestre, no mínimo, na área do concurso.",
+              "Certificado de especialização lato sensu ou de licenciatura plena.",
+              "Título de doutor, quando o regime de trabalho for de dedicação exclusiva."
+            ],
+            c: 0,
+            e: "O piso legal do EBTT é a graduação. A pós-graduação pesa na prova de títulos e na RT, mas não é requisito legal de ingresso.",
+            x: [
+              "Correta. Art. 10, § 1º.",
+              "Requisito inventado para o EBTT. A lei exige graduação.",
+              "Requisito inventado. Licenciatura também não é exigida por lei; bacharéis e tecnólogos podem ingressar.",
+              "Regime de trabalho não altera o requisito de titulação para ingresso."
+            ]
+          },
+          {
+            q: "O Plano de Carreiras e Cargos de Magistério Federal, instituído pela Lei nº 12.772/2012, compreende:",
+            o: [
+              "Apenas a Carreira de Magistério Superior e a Carreira de Magistério do Ensino Básico, Técnico e Tecnológico.",
+              "As carreiras de magistério e o Plano de Carreira dos Cargos Técnico-Administrativos em Educação.",
+              "A Carreira de Magistério Superior, o cargo isolado de Professor Titular-Livre do Magistério Superior, a Carreira de Magistério do Ensino Básico, Técnico e Tecnológico e o cargo isolado de Professor Titular-Livre do Ensino Básico, Técnico e Tecnológico.",
+              "A Carreira de Magistério do Ensino Básico, Técnico e Tecnológico, de existência exclusiva nos Institutos Federais."
+            ],
+            c: 2,
+            e: "Quatro itens no art. 1º: duas carreiras (Superior e EBTT) e dois cargos isolados de Titular-Livre, um para cada.",
+            x: [
+              "Incompleta: deixa de fora os dois cargos isolados de Titular-Livre.",
+              "Os técnico-administrativos têm plano próprio (Lei 11.091/2005), fora da Lei 12.772.",
+              "Correta. Art. 1º, incisos I a IV.",
+              "O EBTT não é exclusivo dos IFs: também existe no Colégio Pedro II, nas escolas técnicas vinculadas e em colégios de aplicação das universidades."
+            ]
+          },
+          {
+            q: "Na reestruturação da Carreira EBTT promovida pela Lei nº 15.141/2025, os docentes posicionados nos níveis da antiga Classe D IV passaram a corresponder aos níveis da:",
+            o: [
+              "Classe Titular.",
+              "Classe B.",
+              "Classe A.",
+              "Classe C."
+            ],
+            c: 3,
+            e: "Correlação: D IV (1 a 4) → C (1 a 4); D III (1 a 4) → B (1 a 4); as classes de entrada antigas (D I e D II) deram lugar à Classe A; Titular continua Titular.",
+            x: [
+              "Titular continuou Titular. D IV é a classe anterior ao topo, que agora se chama C.",
+              "B corresponde à antiga D III.",
+              "A é a nova classe de entrada, no lugar das antigas D I e D II.",
+              "Correta. D IV → C, com os mesmos quatro níveis."
+            ]
+          }
+        ]
+      }
+    ]
   }
 };
