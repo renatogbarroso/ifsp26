@@ -859,37 +859,37 @@ window.LEGIS = {
             ]
           },
           {
-            q: "Nos termos da Lei nº 8.112/1990, a reintegração é:",
+            q: "Assinale a alternativa que contém apenas formas de provimento de cargo público previstas, em vigor, no art. 8º da Lei nº 8.112/1990.",
             o: [
-              "O retorno à atividade de servidor aposentado por invalidez, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria.",
-              "O retorno do servidor estável ao cargo anteriormente ocupado, em razão de inabilitação em estágio probatório relativo a outro cargo.",
-              "O retorno à atividade de servidor em disponibilidade, em cargo de atribuições e vencimentos compatíveis com o anteriormente ocupado.",
-              "A reinvestidura do servidor estável no cargo anteriormente ocupado, ou no resultante de sua transformação, quando invalidada a sua demissão por decisão administrativa ou judicial, com ressarcimento de todas as vantagens."
+              "Nomeação, promoção, transferência e reintegração.",
+              "Nomeação, ascensão, readaptação e recondução.",
+              "Nomeação, readaptação, exoneração e aproveitamento.",
+              "Nomeação, promoção, readaptação, reversão, aproveitamento, reintegração e recondução."
             ],
             c: 3,
-            e: "Quatro 'retornos' que a banca embaralha: reversão (aposentado volta, art. 25), aproveitamento (disponível volta, art. 30), reintegração (demissão anulada, art. 28) e recondução (estável volta ao cargo anterior por inabilitação no estágio de outro cargo ou por reintegração do anterior ocupante, art. 29).",
+            e: "Sete formas em vigor. Ascensão e transferência foram revogadas (Lei 9.527/1997). Exoneração é vacância, não provimento.",
             x: [
-              "Isso é reversão (art. 25, I).",
-              "Isso é recondução (art. 29, I).",
-              "Isso é aproveitamento (art. 30).",
-              "Correta. Art. 28."
+              "Transferência foi revogada.",
+              "Ascensão foi revogada.",
+              "Exoneração é forma de vacância (art. 33), não de provimento.",
+              "Correta. Art. 8º."
             ]
           },
           {
-            q: "Quanto às férias do servidor, a Lei nº 8.112/1990 estabelece que:",
+            q: "Nos termos do art. 142 da Lei nº 8.112/1990, a ação disciplinar prescreverá:",
             o: [
-              "O servidor fará jus a 30 dias de férias, que podem ser acumuladas, até o máximo de dois períodos, no caso de necessidade do serviço, e, para o primeiro período aquisitivo, serão exigidos 12 meses de exercício.",
-              "O servidor fará jus a 45 dias de férias por ano, acumuláveis sem limite.",
-              "Para o primeiro período aquisitivo de férias, serão exigidos 6 meses de exercício.",
-              "É vedado o parcelamento das férias, que devem ser gozadas de uma só vez."
+              "Em 5 anos, quanto às infrações puníveis com demissão, cassação de aposentadoria ou disponibilidade e destituição de cargo em comissão; em 2 anos, quanto à suspensão; e em 180 dias, quanto à advertência.",
+              "Em 5 anos, quanto à suspensão; em 2 anos, quanto à demissão; e em 180 dias, quanto à advertência.",
+              "Em 5 anos, quanto à demissão; em 3 anos, quanto à suspensão; e em 1 ano, quanto à advertência.",
+              "Nunca, quanto às infrações puníveis com demissão, por se tratar de penalidade imprescritível."
             ],
             c: 0,
-            e: "Férias (art. 77): 30 dias; acúmulo de até 2 períodos por necessidade do serviço; 12 meses de exercício para o primeiro período; podem ser parceladas em até três etapas, a pedido do servidor e no interesse da administração.",
+            e: "5 anos / 2 anos / 180 dias. O prazo começa quando o fato se torna conhecido e é interrompido pela abertura de sindicância ou PAD.",
             x: [
-              "Correta. Art. 77, caput e § 1º.",
-              "Inventa 45 dias e acúmulo ilimitado. (Professores podem ter regras próprias de férias em normas da carreira, mas a regra geral da 8.112 é 30 dias.)",
-              "São 12 meses, não 6.",
-              "O parcelamento em até três etapas é permitido (art. 77, § 3º)."
+              "Correta. Art. 142, I a III.",
+              "Inverte demissão e suspensão.",
+              "Inventa 3 anos e 1 ano.",
+              "A demissão prescreve em 5 anos."
             ]
           },
           {
@@ -924,6 +924,97 @@ window.LEGIS = {
               "Correta. I é o art. 130 e § 2º; III é o art. 149.",
               "A II está errada e falta a I.",
               "A II está errada."
+            ]
+          }
+        ]
+      },
+      {
+        t: "Reforço · Retornos, férias e regime disciplinar",
+        arts: "arts. 28, 77, 142, 145 e 149",
+        questoes: [
+          {
+            q: "Nos termos da Lei nº 8.112/1990, a reintegração é:",
+            o: [
+              "O retorno à atividade de servidor aposentado por invalidez, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria.",
+              "O retorno do servidor estável ao cargo anteriormente ocupado, em razão de inabilitação em estágio probatório relativo a outro cargo.",
+              "O retorno à atividade de servidor em disponibilidade, em cargo de atribuições e vencimentos compatíveis com o anteriormente ocupado.",
+              "A reinvestidura do servidor estável no cargo anteriormente ocupado, ou no resultante de sua transformação, quando invalidada a sua demissão por decisão administrativa ou judicial, com ressarcimento de todas as vantagens."
+            ],
+            c: 3,
+            e: "Quatro 'retornos' que a banca embaralha: reversão (aposentado volta, art. 25), aproveitamento (disponível volta, art. 30), reintegração (demissão anulada, art. 28) e recondução (estável volta ao cargo anterior por inabilitação no estágio de outro cargo ou por reintegração do anterior ocupante, art. 29).",
+            x: [
+              "Isso é reversão (art. 25, I).",
+              "Isso é recondução (art. 29, I).",
+              "Isso é aproveitamento (art. 30).",
+              "Correta. Art. 28."
+            ]
+          },
+          {
+            q: "Quanto às férias do servidor, a Lei nº 8.112/1990 estabelece que:",
+            o: [
+              "O servidor fará jus a 45 dias de férias por ano, acumuláveis sem limite.",
+              "Para o primeiro período aquisitivo de férias, serão exigidos 6 meses de exercício.",
+              "O servidor fará jus a 30 dias de férias, que podem ser acumuladas, até o máximo de dois períodos, no caso de necessidade do serviço, e, para o primeiro período aquisitivo, serão exigidos 12 meses de exercício.",
+              "É vedado o parcelamento das férias, que devem ser gozadas de uma só vez."
+            ],
+            c: 2,
+            e: "Férias (art. 77): 30 dias; acúmulo de até 2 períodos por necessidade do serviço; 12 meses de exercício para o primeiro período; podem ser parceladas em até três etapas, a pedido do servidor e no interesse da administração.",
+            x: [
+              "Inventa 45 dias e acúmulo ilimitado. A regra geral da 8.112 é 30 dias.",
+              "São 12 meses, não 6.",
+              "Correta. Art. 77, caput e § 1º.",
+              "O parcelamento em até três etapas é permitido (art. 77, § 3º)."
+            ]
+          },
+          {
+            q: "Concluída a sindicância, a comissão entendeu que a falta cometida pelo servidor justifica a pena de suspensão por 20 dias. Nos termos da Lei nº 8.112/1990:",
+            o: [
+              "A penalidade só poderá ser aplicada após a instauração de processo administrativo disciplinar, pois a sindicância não admite aplicação de penalidade.",
+              "A penalidade pode ser aplicada como resultado da própria sindicância, que admite advertência ou suspensão de até 30 dias, assegurados o contraditório e a ampla defesa.",
+              "A suspensão só pode resultar de sindicância quando não exceder 15 dias.",
+              "A sindicância só pode resultar em arquivamento ou na aplicação de advertência."
+            ],
+            c: 1,
+            e: "Sindicância pode punir, mas só até suspensão de 30 dias (art. 145, II). Suspensão acima de 30 dias, demissão, cassação e destituição exigem PAD (art. 146). Sempre com contraditório e ampla defesa.",
+            x: [
+              "Errado: o art. 145, II, admite advertência ou suspensão de até 30 dias na sindicância.",
+              "Correta. 20 dias está dentro do limite de 30.",
+              "Inventa o limite de 15 dias.",
+              "Esquece a suspensão de até 30 dias e a instauração de PAD."
+            ]
+          },
+          {
+            q: "Segundo o art. 149 da Lei nº 8.112/1990, o processo disciplinar será conduzido por comissão composta de:",
+            o: [
+              "Três servidores estáveis designados pela autoridade competente, que indicará, dentre eles, o seu presidente.",
+              "Cinco servidores, dos quais pelo menos três estáveis, com presidente eleito pelos próprios membros.",
+              "Três servidores, estáveis ou não, com presidente escolhido pelo servidor acusado.",
+              "Dois servidores estáveis e um representante da entidade sindical do acusado."
+            ],
+            c: 0,
+            e: "Três, estáveis, designados pela autoridade, que também indica o presidente. O número é fixo na lei: três.",
+            x: [
+              "Correta. Art. 149, caput.",
+              "Inventa cinco membros e a eleição do presidente.",
+              "Os três devem ser estáveis, e o acusado não escolhe ninguém.",
+              "Não há representante sindical na comissão."
+            ]
+          },
+          {
+            q: "Um servidor cometeu infração punível com advertência, e a autoridade competente tomou conhecimento do fato em 2 de janeiro de 2026. Nos termos do art. 142 da Lei nº 8.112/1990, a ação disciplinar prescreverá em:",
+            o: [
+              "5 anos, contados da data do fato.",
+              "2 anos, contados da data em que o fato se tornou conhecido.",
+              "180 dias, contados da data em que o fato foi praticado.",
+              "180 dias, contados da data em que o fato se tornou conhecido."
+            ],
+            c: 3,
+            e: "Advertência = 180 dias; suspensão = 2 anos; demissão, cassação e destituição = 5 anos. O prazo conta da data em que o fato se tornou CONHECIDO (§ 1º), não da data em que foi praticado.",
+            x: [
+              "5 anos é o prazo da demissão.",
+              "2 anos é o prazo da suspensão.",
+              "Prazo certo, marco errado: conta-se do conhecimento do fato.",
+              "Correta. Art. 142, III e § 1º."
             ]
           }
         ]
