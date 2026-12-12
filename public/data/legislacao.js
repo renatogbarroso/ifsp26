@@ -1115,5 +1115,100 @@ window.LEGIS = {
         ]
       }
     ]
+  },
+  l8429: {
+    blocos: [
+      {
+        t: "Modo rápido · Pegadinhas da Lei de Improbidade",
+        arts: "arts. 1º, 2º, 8º, 9º a 13, 17-B, 20 e 23 (redação da Lei 14.230/2021)",
+        questoes: [
+          {
+            q: "Nos termos do art. 1º da Lei 8.429/1992, com a redação dada pela Lei 14.230/2021, é correto afirmar que:",
+            o: [
+              "Constituem atos de improbidade administrativa as condutas dolosas ou culposas tipificadas nos arts. 9º, 10 e 11.",
+              "Considera-se dolo a mera voluntariedade do agente, ainda que não haja intenção de alcançar resultado ilícito.",
+              "Considera-se dolo a vontade livre e consciente de alcançar o resultado ilícito tipificado nos arts. 9º, 10 e 11, não bastando a voluntariedade do agente; e o mero exercício da função, sem comprovação de ato doloso com fim ilícito, afasta a responsabilidade por improbidade.",
+              "A modalidade culposa permanece apenas para os atos que causam lesão ao erário (art. 10)."
+            ],
+            c: 2,
+            e: "Desde a Lei 14.230/2021, só há improbidade DOLOSA (art. 1º, §§ 1º a 3º). Dolo = vontade livre e consciente de alcançar o resultado ilícito; voluntariedade não basta. O STF confirmou (Tema 1199 e ADIs 7156/7236, julgadas em 2026).",
+            x: [
+              "Não existe mais improbidade culposa: só condutas dolosas (§ 1º).",
+              "O § 2º diz o contrário: NÃO basta a voluntariedade.",
+              "Correta. Art. 1º, §§ 2º e 3º.",
+              "Era a regra antiga do art. 10 (dolo ou culpa). A Lei 14.230 acabou com ela."
+            ]
+          },
+          {
+            q: "Na hipótese de ato de improbidade que importa enriquecimento ilícito (art. 9º), o art. 12, I, da Lei 8.429/1992 prevê, entre outras sanções:",
+            o: [
+              "Perda dos bens ou valores acrescidos ilicitamente, perda da função pública, suspensão dos direitos políticos até 14 anos, multa civil equivalente ao valor do acréscimo patrimonial e proibição de contratar com o poder público por prazo não superior a 14 anos.",
+              "Perda dos bens ou valores acrescidos ilicitamente, perda da função pública, suspensão dos direitos políticos de 8 a 10 anos e multa civil de até 3 vezes o valor do acréscimo patrimonial.",
+              "Perda da função pública, suspensão dos direitos políticos até 12 anos, multa civil equivalente ao valor do dano e proibição de contratar com o poder público por até 12 anos.",
+              "Multa civil de até 24 vezes o valor da remuneração e proibição de contratar com o poder público por até 4 anos, sem perda da função pública."
+            ],
+            c: 0,
+            e: "Escada do art. 12: art. 9º (enriquecimento) = 14 anos / multa = acréscimo / contratar 14; art. 10 (lesão ao erário) = 12 anos / multa = dano / contratar 12; art. 11 (princípios) = multa até 24x a remuneração / contratar 4, sem perda da função nem suspensão de direitos políticos.",
+            x: [
+              "Correta. Art. 12, I.",
+              "É o texto ORIGINAL de 1992 (8 a 10 anos; multa até 3x). Revogado pela Lei 14.230.",
+              "São as sanções do art. 12, II (lesão ao erário).",
+              "São as sanções do art. 12, III (princípios)."
+            ]
+          },
+          {
+            q: "Segundo o art. 23 da Lei 8.429/1992, a ação para a aplicação das sanções previstas na lei prescreve em:",
+            o: [
+              "5 anos, contados do término do exercício de mandato, de cargo em comissão ou de função de confiança.",
+              "8 anos, contados da data em que o fato se tornou conhecido pela autoridade competente.",
+              "Não prescreve, por se tratar de proteção ao patrimônio público.",
+              "8 anos, contados a partir da ocorrência do fato ou, no caso de infrações permanentes, do dia em que cessou a permanência."
+            ],
+            c: 3,
+            e: "Prazo único de 8 anos, contado do FATO (não do conhecimento). Cuidado para não misturar com a Lei 8.112 (art. 142), em que a prescrição disciplinar conta do conhecimento do fato. Em 2026 o STF derrubou a regra que fazia o prazo recomeçar pela METADE (4 anos) após a interrupção.",
+            x: [
+              "Era a regra antiga (5 anos do fim do vínculo). Substituída pela Lei 14.230.",
+              "Mistura com a Lei 8.112: na improbidade conta-se do fato, não do conhecimento.",
+              "As sanções prescrevem. (O que o STF considera imprescritível é o ressarcimento do dano causado por ato doloso de improbidade, não as sanções.)",
+              "Correta. Art. 23, caput."
+            ]
+          },
+          {
+            q: "Conforme o art. 13 da Lei 8.429/1992, sobre a declaração de bens do agente público, é correto afirmar que:",
+            o: [
+              "Deve ser apresentada uma única vez, no ato da posse, e arquivada no serviço de pessoal competente.",
+              "A posse e o exercício ficam condicionados à apresentação da declaração de imposto de renda e proventos de qualquer natureza; a declaração é atualizada anualmente e na data em que o agente deixar o cargo, e será punido com demissão quem se recusar a prestá-la no prazo ou prestar declaração falsa.",
+              "A recusa em apresentar a declaração gera apenas advertência, por não haver prejuízo ao erário.",
+              "A declaração só é exigida dos agentes políticos e dos ocupantes de cargo em comissão."
+            ],
+            c: 1,
+            e: "Art. 13: posse e exercício dependem da declaração de imposto de renda (caput); atualização anual e na saída (§ 2º); recusa ou declaração falsa = DEMISSÃO (§ 3º). Vale para todo agente público, inclusive você ao tomar posse no IF.",
+            x: [
+              "Não é uma vez só: atualiza todo ano e na saída (§ 2º).",
+              "Correta. Art. 13, caput, §§ 2º e 3º.",
+              "A pena é demissão (§ 3º), sem prejuízo de outras sanções.",
+              "Vale para qualquer agente público (art. 2º), não só políticos e comissionados."
+            ]
+          },
+          {
+            q: "De acordo com o art. 8º da Lei 8.429/1992, o sucessor ou o herdeiro daquele que causar dano ao erário ou que se enriquecer ilicitamente:",
+            o: [
+              "Responde integralmente pelas sanções aplicadas ao falecido, inclusive multa civil e suspensão dos direitos políticos.",
+              "Não responde por nada, pois a morte do agente extingue qualquer obrigação decorrente do ato de improbidade.",
+              "Está sujeito apenas à obrigação de repará-lo até o limite do valor da herança ou do patrimônio transferido.",
+              "Responde com seu patrimônio pessoal, sem limite, por solidariedade com o agente."
+            ],
+            c: 2,
+            e: "Art. 8º: o herdeiro só REPARA o dano, e até o limite da herança. Sanções pessoais (suspensão de direitos políticos, perda da função) não passam aos herdeiros.",
+            x: [
+              "Sanções pessoais não se transmitem; só a obrigação de reparar.",
+              "A obrigação de reparar continua, até o limite da herança.",
+              "Correta. Art. 8º.",
+              "Há limite: o valor da herança ou do patrimônio transferido."
+            ]
+          }
+        ]
+      }
+    ]
   }
 };
