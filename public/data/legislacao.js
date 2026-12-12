@@ -1210,5 +1210,100 @@ window.LEGIS = {
         ]
       }
     ]
+  },
+  lbi: {
+    blocos: [
+      {
+        t: "Modo rápido · Pegadinhas da LBI",
+        arts: "arts. 2º, 3º, 27, 28, 30, 42, 44, 45, 47, 51, 52, 63, 77 e 78",
+        questoes: [
+          {
+            q: "Segundo o art. 2º da Lei 13.146/2015 (LBI), considera-se pessoa com deficiência aquela que:",
+            o: [
+              "Possui laudo médico que ateste doença incapacitante, emitido por médico do Sistema Único de Saúde.",
+              "Apresenta qualquer limitação física ou mental, ainda que temporária, que dificulte suas atividades diárias.",
+              "É declarada absolutamente incapaz para os atos da vida civil, em razão de impedimento mental ou intelectual.",
+              "Tem impedimento de longo prazo de natureza física, mental, intelectual ou sensorial, o qual, em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas; a avaliação, quando necessária, será biopsicossocial, realizada por equipe multiprofissional e interdisciplinar."
+            ],
+            c: 3,
+            e: "Modelo social/biopsicossocial: a deficiência nasce da INTERAÇÃO entre o impedimento de longo prazo e as BARREIRAS. Não é só laudo médico. Avaliação biopsicossocial por equipe multiprofissional e interdisciplinar (art. 2º, § 1º).",
+            x: [
+              "É o modelo médico, que a LBI superou: a avaliação é biopsicossocial, por equipe multiprofissional.",
+              "O impedimento é de LONGO PRAZO; limitação temporária não basta.",
+              "A LBI fez o contrário: a deficiência não afeta a plena capacidade civil (art. 6º).",
+              "Correta. Art. 2º, caput e § 1º."
+            ]
+          },
+          {
+            q: "Conforme o art. 28, § 1º, da LBI, às instituições privadas de ensino, de qualquer nível e modalidade, que atendam pessoas com deficiência:",
+            o: [
+              "Aplicam-se obrigatoriamente as medidas de inclusão previstas no artigo, sendo vedada a cobrança de valores adicionais de qualquer natureza em suas mensalidades, anuidades e matrículas no cumprimento dessas determinações.",
+              "Aplicam-se as medidas de inclusão, podendo ser cobrado valor adicional proporcional ao custo do profissional de apoio escolar.",
+              "As medidas de inclusão são facultativas, cabendo apenas ao poder público garanti-las nas escolas públicas.",
+              "É permitido recusar a matrícula quando a escola comprovar não possuir estrutura adequada, sem consequência penal."
+            ],
+            c: 0,
+            e: "Escola privada também é obrigada a incluir e NÃO pode cobrar a mais por isso (o STF validou na ADI 5357). Recusar, cobrar valor adicional, suspender ou cancelar matrícula em razão da deficiência é crime: reclusão de 2 a 5 anos e multa (art. 8º, I, da Lei 7.853/1989, com redação da LBI).",
+            x: [
+              "Correta. Art. 28, § 1º.",
+              "Qualquer valor adicional é vedado, inclusive para o profissional de apoio.",
+              "As medidas são obrigatórias também para a rede privada.",
+              "Recusar matrícula em razão da deficiência é crime (2 a 5 anos de reclusão e multa)."
+            ]
+          },
+          {
+            q: "Sobre acessibilidade na LBI, analise as afirmativas.\nI. Os hotéis, pousadas e similares já existentes devem disponibilizar pelo menos 10% de seus dormitórios acessíveis, garantida, no mínimo, uma unidade acessível.\nII. Em estacionamentos abertos ao público, devem ser reservadas vagas equivalentes a 2% do total, garantida, no mínimo, uma vaga sinalizada.\nIII. As frotas de empresas de táxi devem reservar 10% de seus veículos acessíveis, podendo ser cobrada tarifa diferenciada pelo serviço.\nIV. As locadoras de veículos são obrigadas a oferecer 1 veículo adaptado para uso de pessoa com deficiência a cada conjunto de 20 veículos da frota.\nEstá correto o que se afirma em:",
+            o: [
+              "I e II, apenas.",
+              "I, II e III, apenas.",
+              "I, II e IV, apenas.",
+              "I, II, III e IV."
+            ],
+            c: 2,
+            e: "Números da LBI: hotéis 10% dos dormitórios (mín. 1) — art. 45; vagas 2% (mín. 1) — art. 47, § 1º; táxis 10% da frota, SEM cobrança diferenciada — art. 51; locadoras 1 adaptado a cada 20 — art. 52.",
+            x: [
+              "Incompleta: a IV também está correta (art. 52).",
+              "A III está errada: é proibida a cobrança diferenciada nos táxis acessíveis.",
+              "Correta. Arts. 45, 47, § 1º, e 52.",
+              "A III está errada."
+            ]
+          },
+          {
+            q: "No capítulo do direito à cultura, ao esporte, ao turismo e ao lazer, o art. 42, § 1º, da LBI estabelece que:",
+            o: [
+              "A oferta de obra intelectual em formato acessível depende de autorização prévia do titular dos direitos autorais.",
+              "É vedada a recusa de oferta de obra intelectual em formato acessível à pessoa com deficiência, sob qualquer argumento, inclusive sob a alegação de proteção dos direitos de propriedade intelectual.",
+              "Apenas obras financiadas com recursos públicos precisam ser oferecidas em formato acessível.",
+              "A recusa é permitida quando a adaptação gerar custo superior a 10% do valor da obra."
+            ],
+            c: 1,
+            e: "Art. 42, § 1º: propriedade intelectual NÃO é desculpa para negar formato acessível. Ponte com o art. 68: o poder público deve incentivar livros em formatos acessíveis, inclusive nas publicações da administração pública.",
+            x: [
+              "Não há essa condição; a lei veda a recusa \"sob qualquer argumento\".",
+              "Correta. Art. 42, § 1º.",
+              "A vedação vale para qualquer obra intelectual, não só as financiadas com dinheiro público.",
+              "Não existe esse percentual na lei."
+            ]
+          },
+          {
+            q: "Nos termos do art. 3º, XIII, da LBI, o profissional de apoio escolar é a pessoa que:",
+            o: [
+              "Ministra o atendimento educacional especializado em sala de recursos multifuncionais, devendo ter licenciatura em educação especial.",
+              "Exerce atividades de alimentação, higiene e locomoção do estudante com deficiência e atua em todas as atividades escolares nas quais se fizer necessária, em todos os níveis e modalidades, em instituições públicas e privadas, excluídas as técnicas ou procedimentos identificados com profissões legalmente estabelecidas.",
+              "Atua somente na educação infantil e no ensino fundamental, em escolas públicas.",
+              "Substitui o professor regente na condução das aulas para o estudante com deficiência."
+            ],
+            c: 1,
+            e: "Profissional de apoio escolar = alimentação, higiene e locomoção, em TODOS os níveis e modalidades, público e privado. Não faz procedimentos de profissões regulamentadas (ex.: enfermagem) e não substitui o professor nem o AEE.",
+            x: [
+              "Esse é o professor do atendimento educacional especializado (AEE), outra figura.",
+              "Correta. Art. 3º, XIII.",
+              "Vale para todos os níveis e modalidades, inclusive educação profissional e superior, públicas e privadas.",
+              "Não substitui o professor; apoia o estudante."
+            ]
+          }
+        ]
+      }
+    ]
   }
 };
