@@ -739,5 +739,100 @@ window.LEGIS = {
         ]
       }
     ]
+  },
+  ldb: {
+    blocos: [
+      {
+        t: "Modo rápido · Pegadinhas da LDB",
+        arts: "arts. 3º a 67",
+        questoes: [
+          {
+            q: "De acordo com a Lei nº 9.394/1996 (LDB), em sua redação vigente, assinale a alternativa correta.",
+            o: [
+              "A educação básica é obrigatória e gratuita dos 6 aos 17 anos de idade.",
+              "O ensino médio tem carga horária mínima anual de 800 horas, distribuídas por um mínimo de 180 dias de efetivo trabalho escolar.",
+              "A carga horária mínima anual é de 800 horas no ensino fundamental e de 1.000 horas no ensino médio, distribuídas por um mínimo de 200 dias de efetivo trabalho escolar.",
+              "Exige-se para aprovação a frequência mínima de 70% do total de horas letivas."
+            ],
+            c: 2,
+            e: "Números da LDB: obrigatória dos 4 aos 17 anos (art. 4º, I); 800 h no fundamental e 1.000 h no médio, 200 dias letivos (art. 24, I, Lei 14.945/2024); frequência mínima de 75% (art. 24, VI).",
+            x: [
+              "Troca a idade inicial: são 4 anos (pré-escola), não 6.",
+              "Dois erros: o médio tem 1.000 horas anuais, e o mínimo é de 200 dias letivos.",
+              "Correta. Art. 24, I.",
+              "Troca o percentual: a frequência mínima é de 75%."
+            ]
+          },
+          {
+            q: "Conforme o art. 26-A da LDB, com a redação da Lei nº 11.645/2008:",
+            o: [
+              "Nos estabelecimentos de ensino fundamental e de ensino médio, públicos e privados, torna-se obrigatório o estudo da história e cultura afro-brasileira e indígena, ministrado no âmbito de todo o currículo escolar, em especial nas áreas de educação artística e de literatura e história brasileiras.",
+              "O estudo da história e cultura afro-brasileira e indígena é obrigatório apenas nos estabelecimentos públicos de ensino.",
+              "O estudo da história e cultura afro-brasileira e indígena deve ser ministrado como disciplina específica e obrigatória no ensino médio.",
+              "A obrigatoriedade alcança todos os níveis, da educação infantil à educação superior."
+            ],
+            c: 0,
+            e: "Art. 26-A: fundamental e médio, públicos E privados, em todo o currículo, especialmente educação artística, literatura e história brasileiras. A Lei 10.639/2003 trouxe a cultura afro-brasileira; a 11.645/2008 acrescentou a indígena.",
+            x: [
+              "Correta. Art. 26-A, caput e § 2º.",
+              "Restringe ao público. A lei inclui expressamente os privados.",
+              "Não é disciplina específica: o conteúdo atravessa todo o currículo.",
+              "Amplia demais: a lei fala em ensino fundamental e médio."
+            ]
+          },
+          {
+            q: "Nos termos do art. 36-C da LDB, a educação profissional técnica de nível médio articulada será desenvolvida de forma:",
+            o: [
+              "Concomitante, com matrícula única, oferecida somente a quem já tenha concluído o ensino médio.",
+              "Subsequente, oferecida a quem esteja cursando o ensino médio, com matrículas distintas.",
+              "Integrada, oferecida somente a quem já tenha concluído o ensino médio.",
+              "Integrada, oferecida somente a quem já tenha concluído o ensino fundamental, com matrícula única para cada aluno, ou concomitante, com matrículas distintas para cada curso."
+            ],
+            c: 3,
+            e: "Integrada = concluiu o fundamental, matrícula única. Concomitante = cursando o médio, matrículas distintas (mesma ou outra instituição). Subsequente = já concluiu o médio (art. 36-B, II).",
+            x: [
+              "Mistura tudo: a concomitante tem matrículas distintas, e quem já concluiu o médio faz o subsequente.",
+              "Inverte: o subsequente é para quem JÁ concluiu o ensino médio.",
+              "Troca a etapa: a integrada é para quem concluiu o fundamental.",
+              "Correta. Art. 36-C, I e II."
+            ]
+          },
+          {
+            q: "Segundo o art. 62 da LDB, a formação de docentes para atuar na educação básica:",
+            o: [
+              "Far-se-á exclusivamente em nível superior, em todas as etapas, vedada a formação em nível médio.",
+              "Far-se-á em nível superior, em curso de licenciatura plena, admitida, como formação mínima para o magistério na educação infantil e nos cinco primeiros anos do ensino fundamental, a oferecida em nível médio, na modalidade normal.",
+              "Admite a formação em nível médio, na modalidade normal, para todo o ensino fundamental.",
+              "Pode ser feita em curso de bacharelado, dispensada qualquer complementação pedagógica."
+            ],
+            c: 1,
+            e: "Regra: licenciatura plena. Exceção: nível médio (normal) como formação mínima só para educação infantil e anos iniciais (1º ao 5º ano).",
+            x: [
+              "Ignora a exceção do nível médio na modalidade normal.",
+              "Correta. Art. 62, caput.",
+              "Amplia a exceção: vale só para os cinco primeiros anos do fundamental.",
+              "A regra é a licenciatura; bacharéis precisam de formação pedagógica complementar."
+            ]
+          },
+          {
+            q: "Sobre a LDB, analise as afirmativas.\nI. A educação especial será oferecida preferencialmente na rede regular de ensino, com início na educação infantil e ao longo da vida.\nII. O ingresso no magistério público dar-se-á por concurso público de provas ou de provas e títulos.\nIII. A experiência docente é pré-requisito para o exercício profissional de quaisquer outras funções de magistério, nos termos das normas de cada sistema de ensino.\nEstá correto o que se afirma em:",
+            o: [
+              "I, apenas.",
+              "I, II e III.",
+              "I e III, apenas.",
+              "II e III, apenas."
+            ],
+            c: 2,
+            e: "Pegadinha cruzada: a LDB (art. 67, I) exige concurso de provas E títulos; quem fala em 'provas ou provas e títulos' é a Lei 12.772 (art. 10) para o ingresso no EBTT.",
+            x: [
+              "Incompleta: a III também está correta (art. 67, § 1º).",
+              "A II está errada.",
+              "Correta. I é o art. 58, caput e § 3º; III é o art. 67, § 1º.",
+              "A II está errada e falta a I."
+            ]
+          }
+        ]
+      }
+    ]
   }
 };
