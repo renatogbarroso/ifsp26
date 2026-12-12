@@ -834,5 +834,100 @@ window.LEGIS = {
         ]
       }
     ]
+  },
+  l8112: {
+    blocos: [
+      {
+        t: "Modo rápido · Pegadinhas da Lei 8.112",
+        arts: "provimento, vacância, direitos, regime disciplinar e PAD",
+        questoes: [
+          {
+            q: "De acordo com a Lei nº 8.112/1990, quanto aos prazos de posse e de exercício:",
+            o: [
+              "A posse ocorrerá no prazo de 15 dias contados da publicação do ato de provimento, e o exercício, em até 30 dias contados da posse.",
+              "A posse ocorrerá no prazo de 30 dias contados da publicação do ato de provimento, e é de 15 dias o prazo para o servidor entrar em exercício, contados da data da posse.",
+              "A posse ocorrerá no prazo de 30 dias contados da nomeação, e o exercício, em até 30 dias contados da posse.",
+              "A posse e o exercício ocorrerão, respectivamente, em 30 e 15 dias, ambos contados da publicação do ato de provimento."
+            ],
+            c: 1,
+            e: "30 para tomar posse (da publicação), 15 para entrar em exercício (da posse). Os marcos iniciais são diferentes.",
+            x: [
+              "Inverte os prazos.",
+              "Correta. Art. 13, § 1º, e art. 15, § 1º.",
+              "Troca o marco inicial da posse (é a publicação do ato) e o prazo do exercício (15 dias).",
+              "Troca o marco do exercício: conta da posse, não da publicação."
+            ]
+          },
+          {
+            q: "Assinale a alternativa que contém apenas formas de provimento de cargo público previstas, em vigor, no art. 8º da Lei nº 8.112/1990.",
+            o: [
+              "Nomeação, promoção, transferência e reintegração.",
+              "Nomeação, ascensão, readaptação e recondução.",
+              "Nomeação, readaptação, exoneração e aproveitamento.",
+              "Nomeação, promoção, readaptação, reversão, aproveitamento, reintegração e recondução."
+            ],
+            c: 3,
+            e: "Sete formas em vigor. Ascensão e transferência foram revogadas (Lei 9.527/1997). Exoneração é vacância, não provimento.",
+            x: [
+              "Transferência foi revogada.",
+              "Ascensão foi revogada.",
+              "Exoneração é forma de vacância (art. 33), não de provimento.",
+              "Correta. Art. 8º."
+            ]
+          },
+          {
+            q: "Nos termos do art. 142 da Lei nº 8.112/1990, a ação disciplinar prescreverá:",
+            o: [
+              "Em 5 anos, quanto às infrações puníveis com demissão, cassação de aposentadoria ou disponibilidade e destituição de cargo em comissão; em 2 anos, quanto à suspensão; e em 180 dias, quanto à advertência.",
+              "Em 5 anos, quanto à suspensão; em 2 anos, quanto à demissão; e em 180 dias, quanto à advertência.",
+              "Em 5 anos, quanto à demissão; em 3 anos, quanto à suspensão; e em 1 ano, quanto à advertência.",
+              "Nunca, quanto às infrações puníveis com demissão, por se tratar de penalidade imprescritível."
+            ],
+            c: 0,
+            e: "5 anos / 2 anos / 180 dias. O prazo começa quando o fato se torna conhecido e é interrompido pela abertura de sindicância ou PAD.",
+            x: [
+              "Correta. Art. 142, I a III.",
+              "Inverte demissão e suspensão.",
+              "Inventa 3 anos e 1 ano.",
+              "A demissão prescreve em 5 anos."
+            ]
+          },
+          {
+            q: "Segundo o art. 145 da Lei nº 8.112/1990, da sindicância poderá resultar:",
+            o: [
+              "Arquivamento, advertência ou suspensão de até 90 dias, em prazo de 60 dias.",
+              "Aplicação direta da pena de demissão, quando a falta for grave.",
+              "Arquivamento do processo; aplicação de advertência ou suspensão de até 30 dias; ou instauração de processo disciplinar, com prazo de conclusão de 30 dias, prorrogável por igual período.",
+              "Apenas o arquivamento ou a instauração de processo disciplinar, vedada a aplicação de penalidade."
+            ],
+            c: 2,
+            e: "Sindicância: até 30 dias de suspensão e 30 dias de prazo (prorrogável por igual). Acima disso (suspensão maior que 30 dias, demissão), só com PAD.",
+            x: [
+              "Troca os números: suspensão de até 30 dias e prazo de 30 dias.",
+              "Demissão exige processo administrativo disciplinar.",
+              "Correta. Art. 145, I a III e parágrafo único.",
+              "A sindicância pode aplicar advertência ou suspensão de até 30 dias."
+            ]
+          },
+          {
+            q: "Sobre o regime disciplinar e o processo administrativo disciplinar da Lei nº 8.112/1990, analise as afirmativas.\nI. A suspensão não pode exceder 90 dias e, havendo conveniência para o serviço, pode ser convertida em multa de 50% por dia de vencimento ou remuneração.\nII. O afastamento preventivo do servidor pode durar até 90 dias, com perda da remuneração.\nIII. O processo disciplinar é conduzido por comissão composta de três servidores estáveis.\nEstá correto o que se afirma em:",
+            o: [
+              "I, apenas.",
+              "I e III, apenas.",
+              "II e III, apenas.",
+              "I, II e III."
+            ],
+            c: 1,
+            e: "Afastamento preventivo: até 60 dias, prorrogável por igual prazo, SEM prejuízo da remuneração (art. 147). É cautelar, não punição.",
+            x: [
+              "Incompleta: a III também está correta (art. 149).",
+              "Correta. I é o art. 130 e § 2º; III é o art. 149.",
+              "A II está errada e falta a I.",
+              "A II está errada."
+            ]
+          }
+        ]
+      }
+    ]
   }
 };
