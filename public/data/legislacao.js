@@ -960,7 +960,7 @@ window.LEGIS = {
             c: 2,
             e: "Férias (art. 77): 30 dias; acúmulo de até 2 períodos por necessidade do serviço; 12 meses de exercício para o primeiro período; podem ser parceladas em até três etapas, a pedido do servidor e no interesse da administração.",
             x: [
-              "Inventa 45 dias e acúmulo ilimitado. A regra geral da 8.112 é 30 dias.",
+              "Inventa acúmulo ilimitado, e 45 dias não é a regra da 8.112 (30 dias). Atenção: os docentes do magistério federal têm 45 dias, mas por lei própria (art. 36 da Lei 12.772), não pela 8.112.",
               "São 12 meses, não 6.",
               "Correta. Art. 77, caput e § 1º.",
               "O parcelamento em até três etapas é permitido (art. 77, § 3º)."
@@ -1015,6 +1015,101 @@ window.LEGIS = {
               "2 anos é o prazo da suspensão.",
               "Prazo certo, marco errado: conta-se do conhecimento do fato.",
               "Correta. Art. 142, III e § 1º."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  cf88: {
+    blocos: [
+      {
+        t: "Modo rápido · Pegadinhas da Constituição",
+        arts: "arts. 7º, 37, 41, 205 a 214, 218 e 226 a 230",
+        questoes: [
+          {
+            q: "Conforme o art. 37, inciso III, da Constituição Federal, o prazo de validade do concurso público será de:",
+            o: [
+              "Até 4 anos, prorrogável uma vez, por igual período.",
+              "Até 2 anos, prorrogável uma vez, por igual período.",
+              "2 anos, improrrogável.",
+              "Até 2 anos, prorrogável sucessivas vezes, enquanto houver candidatos aprovados."
+            ],
+            c: 1,
+            e: "Até 2 anos + uma prorrogação por igual período. Ou seja: no máximo 4 anos no total, mas o prazo inicial é de ATÉ 2.",
+            x: [
+              "Troca o prazo inicial: até 2 anos (4 é o máximo com a prorrogação).",
+              "Correta. Art. 37, III.",
+              "A prorrogação é permitida, uma vez.",
+              "Só uma prorrogação."
+            ]
+          },
+          {
+            q: "Nos termos do art. 41 da Constituição Federal, é correto afirmar que:",
+            o: [
+              "São estáveis após 2 anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público.",
+              "O servidor estável só perderá o cargo em virtude de sentença judicial transitada em julgado.",
+              "São estáveis após 3 anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público, e o servidor estável perderá o cargo em virtude de sentença judicial transitada em julgado, mediante processo administrativo com ampla defesa ou mediante procedimento de avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla defesa.",
+              "A estabilidade estende-se aos ocupantes de cargos em comissão após 3 anos de exercício."
+            ],
+            c: 2,
+            e: "Estabilidade: 3 anos + avaliação especial de desempenho por comissão (§ 4º). Perda do cargo: sentença transitada em julgado, processo administrativo ou avaliação periódica (lei complementar). Cargo em comissão nunca dá estabilidade.",
+            x: [
+              "São 3 anos (EC 19/1998). Os 24 meses ficaram só no texto do art. 20 da Lei 8.112.",
+              "Esquece o processo administrativo e a avaliação periódica de desempenho.",
+              "Correta. Art. 41, caput e § 1º.",
+              "Cargo em comissão é de livre nomeação e exoneração; não gera estabilidade."
+            ]
+          },
+          {
+            q: "Segundo o art. 212 da Constituição Federal, na manutenção e no desenvolvimento do ensino:",
+            o: [
+              "A União aplicará, anualmente, nunca menos de 18%, e os Estados, o Distrito Federal e os Municípios, 25%, no mínimo, da receita resultante de impostos, compreendida a proveniente de transferências.",
+              "A União aplicará, anualmente, nunca menos de 25%, e os Estados, o Distrito Federal e os Municípios, 18%, no mínimo, da receita resultante de impostos.",
+              "Todos os entes aplicarão, anualmente, no mínimo 18% da receita corrente líquida.",
+              "A União aplicará, anualmente, nunca menos de 10% do Produto Interno Bruto."
+            ],
+            c: 0,
+            e: "União 18%; Estados, DF e Municípios 25% — da receita de IMPOSTOS (incluídas as transferências). Os 10% do PIB são meta de plano nacional de educação, não o piso do art. 212.",
+            x: [
+              "Correta. Art. 212, caput.",
+              "Inverte os percentuais.",
+              "Errado no percentual e na base de cálculo (é receita de impostos).",
+              "Confunde com meta de PNE; o art. 212 fala em percentual da receita de impostos."
+            ]
+          },
+          {
+            q: "Conforme o art. 207 da Constituição Federal, as universidades:",
+            o: [
+              "Gozam de autonomia apenas didático-científica, cabendo ao Ministério da Educação sua gestão administrativa e financeira.",
+              "Gozam de autonomia plena, inclusive para legislar sobre seus servidores.",
+              "Obedecerão ao princípio da indissociabilidade entre ensino e pesquisa, sendo a extensão atividade facultativa.",
+              "Gozam de autonomia didático-científica, administrativa e de gestão financeira e patrimonial, e obedecerão ao princípio de indissociabilidade entre ensino, pesquisa e extensão, sendo-lhes facultado admitir professores, técnicos e cientistas estrangeiros, na forma da lei."
+            ],
+            c: 3,
+            e: "Art. 207: três autonomias (didático-científica; administrativa; de gestão financeira e patrimonial) + o tripé indissociável ensino-pesquisa-extensão. § 1º: podem admitir estrangeiros; § 2º: vale também para instituições de pesquisa científica e tecnológica.",
+            x: [
+              "Corta as autonomias administrativa e de gestão financeira e patrimonial.",
+              "Autonomia não é soberania: a universidade não legisla; segue a lei.",
+              "Tira a extensão do tripé, que é indissociável.",
+              "Correta. Art. 207, caput e § 1º."
+            ]
+          },
+          {
+            q: "Sobre a proteção à criança, ao adolescente e ao idoso na Constituição Federal, analise as afirmativas.\nI. Aos maiores de 65 anos é garantida a gratuidade dos transportes coletivos urbanos.\nII. Os programas de amparo aos idosos serão executados preferencialmente em instituições de longa permanência.\nIII. São penalmente inimputáveis os menores de 18 anos, sujeitos às normas da legislação especial.\nEstá correto o que se afirma em:",
+            o: [
+              "I, apenas.",
+              "II e III, apenas.",
+              "I e III, apenas.",
+              "I, II e III."
+            ],
+            c: 2,
+            e: "Art. 230: amparo ao idoso PREFERENCIALMENTE EM SEUS LARES (§ 1º) e transporte coletivo urbano gratuito aos maiores de 65 (§ 2º). Art. 228: menores de 18 são inimputáveis (respondem pelo ECA).",
+            x: [
+              "Incompleta: a III também está correta (art. 228).",
+              "A II está errada: o amparo é preferencialmente nos lares.",
+              "Correta. Art. 230, § 2º, e art. 228.",
+              "A II está errada."
             ]
           }
         ]
