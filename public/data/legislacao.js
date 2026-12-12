@@ -859,37 +859,37 @@ window.LEGIS = {
             ]
           },
           {
-            q: "Assinale a alternativa que contém apenas formas de provimento de cargo público previstas, em vigor, no art. 8º da Lei nº 8.112/1990.",
+            q: "Nos termos da Lei nº 8.112/1990, a reintegração é:",
             o: [
-              "Nomeação, promoção, transferência e reintegração.",
-              "Nomeação, ascensão, readaptação e recondução.",
-              "Nomeação, readaptação, exoneração e aproveitamento.",
-              "Nomeação, promoção, readaptação, reversão, aproveitamento, reintegração e recondução."
+              "O retorno à atividade de servidor aposentado por invalidez, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria.",
+              "O retorno do servidor estável ao cargo anteriormente ocupado, em razão de inabilitação em estágio probatório relativo a outro cargo.",
+              "O retorno à atividade de servidor em disponibilidade, em cargo de atribuições e vencimentos compatíveis com o anteriormente ocupado.",
+              "A reinvestidura do servidor estável no cargo anteriormente ocupado, ou no resultante de sua transformação, quando invalidada a sua demissão por decisão administrativa ou judicial, com ressarcimento de todas as vantagens."
             ],
             c: 3,
-            e: "Sete formas em vigor. Ascensão e transferência foram revogadas (Lei 9.527/1997). Exoneração é vacância, não provimento.",
+            e: "Quatro 'retornos' que a banca embaralha: reversão (aposentado volta, art. 25), aproveitamento (disponível volta, art. 30), reintegração (demissão anulada, art. 28) e recondução (estável volta ao cargo anterior por inabilitação no estágio de outro cargo ou por reintegração do anterior ocupante, art. 29).",
             x: [
-              "Transferência foi revogada.",
-              "Ascensão foi revogada.",
-              "Exoneração é forma de vacância (art. 33), não de provimento.",
-              "Correta. Art. 8º."
+              "Isso é reversão (art. 25, I).",
+              "Isso é recondução (art. 29, I).",
+              "Isso é aproveitamento (art. 30).",
+              "Correta. Art. 28."
             ]
           },
           {
-            q: "Nos termos do art. 142 da Lei nº 8.112/1990, a ação disciplinar prescreverá:",
+            q: "Quanto às férias do servidor, a Lei nº 8.112/1990 estabelece que:",
             o: [
-              "Em 5 anos, quanto às infrações puníveis com demissão, cassação de aposentadoria ou disponibilidade e destituição de cargo em comissão; em 2 anos, quanto à suspensão; e em 180 dias, quanto à advertência.",
-              "Em 5 anos, quanto à suspensão; em 2 anos, quanto à demissão; e em 180 dias, quanto à advertência.",
-              "Em 5 anos, quanto à demissão; em 3 anos, quanto à suspensão; e em 1 ano, quanto à advertência.",
-              "Nunca, quanto às infrações puníveis com demissão, por se tratar de penalidade imprescritível."
+              "O servidor fará jus a 30 dias de férias, que podem ser acumuladas, até o máximo de dois períodos, no caso de necessidade do serviço, e, para o primeiro período aquisitivo, serão exigidos 12 meses de exercício.",
+              "O servidor fará jus a 45 dias de férias por ano, acumuláveis sem limite.",
+              "Para o primeiro período aquisitivo de férias, serão exigidos 6 meses de exercício.",
+              "É vedado o parcelamento das férias, que devem ser gozadas de uma só vez."
             ],
             c: 0,
-            e: "5 anos / 2 anos / 180 dias. O prazo começa quando o fato se torna conhecido e é interrompido pela abertura de sindicância ou PAD.",
+            e: "Férias (art. 77): 30 dias; acúmulo de até 2 períodos por necessidade do serviço; 12 meses de exercício para o primeiro período; podem ser parceladas em até três etapas, a pedido do servidor e no interesse da administração.",
             x: [
-              "Correta. Art. 142, I a III.",
-              "Inverte demissão e suspensão.",
-              "Inventa 3 anos e 1 ano.",
-              "A demissão prescreve em 5 anos."
+              "Correta. Art. 77, caput e § 1º.",
+              "Inventa 45 dias e acúmulo ilimitado. (Professores podem ter regras próprias de férias em normas da carreira, mas a regra geral da 8.112 é 30 dias.)",
+              "São 12 meses, não 6.",
+              "O parcelamento em até três etapas é permitido (art. 77, § 3º)."
             ]
           },
           {

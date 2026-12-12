@@ -1003,6 +1003,7 @@
       var tent = { n: hist.length + 1, ids: ids, flags: rr.flags, pick: rr.pick, notas: rr.notas, res: res, fim: iso(hoje()) };
       hist.push(tent);
       estado.rev[chave] = tent;
+      estado.ultimaLista = chave; // a exportação abre já filtrada pelo conteúdo desta lista
       delete estado.rasc[chave];
       verTent = null;
       salvar();
@@ -1145,8 +1146,10 @@
       janelaExp.addEventListener("click", function (ev) { if (ev.target === janelaExp) janelaExp.close(); });
       document.body.appendChild(janelaExp);
     }
-    var selAutor = h("select", {}, [h("option", { value: "", text: "Tudo (pedagogia e legislação)" }), h("option", { value: "leg", text: "Só legislação" })].concat(
-      window.PEDAGOGIA.slice().sort(function (a, b) { return a.ordem - b.ordem; }).map(function (c) { return h("option", { value: c.id, text: c.curto || nomeAutor(c) }); })));
+    var selAutor = h("select", {}, [h("option", { value: "", text: "Tudo (pedagogia e legislação)" }), h("option", { value: "leg", text: "Só legislação (todas as normas)" })]
+      .concat(window.BASE.legislacao.filter(function (l) { return idsNorma(l.id).length; }).map(function (l) { return h("option", { value: "leg:" + l.id, text: "Legislação · " + l.titulo }); }))
+      .concat(window.PEDAGOGIA.slice().sort(function (a, b) { return a.ordem - b.ordem; }).map(function (c) { return h("option", { value: c.id, text: "Pedagogia · " + (c.curto || nomeAutor(c)) }); })));
+    selAutor.value = conteudoPadraoExportacao();
     var selTent = h("select", {}, [h("option", { value: "ultima", text: "Só a última tentativa de cada lista" }), h("option", { value: "todas", text: "Todas as tentativas" })]);
     var selQ = h("select", {}, [h("option", { value: "todas", text: "Todas as questões" }), h("option", { value: "problemas", text: "Só as que não foram certeza e acerto" })]);
     var selFmt = h("select", {}, [h("option", { value: "completo", text: "Completo (com textos)" }), h("option", { value: "compacto", text: "Compacto (só códigos e flags)" })]);
@@ -1168,7 +1171,7 @@
     }
     function baixar() {
       var blob = new Blob([saida.value], { type: "text/plain;charset=utf-8" });
-      var a = h("a", { href: URL.createObjectURL(blob), download: "ifsp26-respostas-" + iso(hoje()) + ".txt" });
+      var a = h("a", { href: URL.createObjectURL(blob), download: "ifsp26-respostas-" + iso(hoje()) + "-" + horaArquivo() + ".txt" });
       document.body.appendChild(a); a.click(); a.remove();
     }
     janelaExp.innerHTML = "";
@@ -1194,15 +1197,27 @@
     if (!janelaExp.open) janelaExp.showModal();
   }
 
+  // Conteúdo já selecionado ao abrir a exportação: o da última lista finalizada.
+  function conteudoPadraoExportacao() {
+    var k = estado.ultimaLista || "";
+    if (k.indexOf("leg:") === 0) return "leg:" + k.split(":")[1];
+    if (k.indexOf("card:") === 0 || k.indexOf("conc:") === 0) { var id = k.split(":")[1]; if (window.PEDAGOGIA.some(function (c) { return c.id === id; })) return id; }
+    return "leg";
+  }
+  function doisDig(n) { return (n < 10 ? "0" : "") + n; }
+  function horaAgora() { var d = new Date(); return doisDig(d.getHours()) + ":" + doisDig(d.getMinutes()); }
+  function horaArquivo() { var d = new Date(); return doisDig(d.getHours()) + doisDig(d.getMinutes()); }
+
   function textoExportacao(op) {
     var L = [], nListas = 0, nQ = 0;
     var compacto = op.fmt === "compacto";
-    L.push("EXPORTAÇÃO IFSP26 v" + window.BASE.versao + " · " + fmtData(iso(hoje())));
+    L.push("EXPORTAÇÃO IFSP26 v" + window.BASE.versao + " · " + fmtData(iso(hoje())) + " às " + horaAgora());
     L.push("Flags por alternativa (ordem A B C D): E=Excluída, T=Talvez, A=Acho que é, C=Certeza, -=sem flag. Asterisco = escolhida no desempate.");
     L.push("Domínio 0-100 pela última tentativa de cada questão: certeza e acertou=100, acertou com dúvida=60, chute=25, erro=0.");
     L.push("");
-    var cards = op.autor === "leg" ? [] : window.PEDAGOGIA.slice().sort(function (a, b) { return a.ordem - b.ordem; }).filter(function (c) { return !op.autor || c.id === op.autor; });
-    var normas = (!op.autor || op.autor === "leg") ? window.BASE.legislacao.filter(function (l) { return idsNorma(l.id).length; }) : [];
+    var soLeg = (op.autor || "").indexOf("leg") === 0;
+    var cards = soLeg ? [] : window.PEDAGOGIA.slice().sort(function (a, b) { return a.ordem - b.ordem; }).filter(function (c) { return !op.autor || c.id === op.autor; });
+    var normas = (!op.autor || soLeg) ? window.BASE.legislacao.filter(function (l) { return idsNorma(l.id).length && (op.autor.indexOf("leg:") !== 0 || op.autor === "leg:" + l.id); }) : [];
     L.push("RESUMO");
     cards.forEach(function (c) {
       var p = pontuar(IDS_AUTOR[c.id]);
@@ -1267,8 +1282,8 @@
       (window.LEGIS[l.id].blocos || []).forEach(function (b, k) { bloco(b.t, "leg:" + l.id + ":" + k); });
       if (L.length === cab) L.splice(antes, L.length - antes);
     });
-    var doAutor = op.autor && op.autor !== "leg" ? function (id) { return MAPA_Q[id].card.id === op.autor; } : null;
-    if (op.autor !== "leg") {
+    var doAutor = op.autor && !soLeg ? function (id) { return MAPA_Q[id].card.id === op.autor; } : null;
+    if (!soLeg) {
     var antesT = L.length;
     L.push("=== Treinos aleatórios ===");
     var cabT = L.length;
