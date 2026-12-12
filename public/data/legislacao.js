@@ -747,20 +747,20 @@ window.LEGIS = {
         arts: "arts. 3º a 67",
         questoes: [
           {
-            q: "De acordo com a Lei nº 9.394/1996 (LDB), em sua redação vigente, assinale a alternativa correta.",
+            q: "Quanto à organização da educação nacional, conforme os arts. 10 e 11 da LDB (Lei nº 9.394/1996), é correto afirmar que:",
             o: [
-              "A educação básica é obrigatória e gratuita dos 6 aos 17 anos de idade.",
-              "O ensino médio tem carga horária mínima anual de 800 horas, distribuídas por um mínimo de 180 dias de efetivo trabalho escolar.",
-              "A carga horária mínima anual é de 800 horas no ensino fundamental e de 1.000 horas no ensino médio, distribuídas por um mínimo de 200 dias de efetivo trabalho escolar.",
-              "Exige-se para aprovação a frequência mínima de 70% do total de horas letivas."
+              "Os Municípios incumbir-se-ão de oferecer, com prioridade, o ensino médio.",
+              "Os Estados incumbir-se-ão de assegurar o ensino fundamental e oferecer, com prioridade, o ensino médio, e os Municípios, de oferecer a educação infantil em creches e pré-escolas e, com prioridade, o ensino fundamental.",
+              "A União incumbir-se-á de oferecer, com prioridade, a educação infantil.",
+              "Os Estados incumbir-se-ão de oferecer, com prioridade, a educação infantil, e os Municípios, o ensino médio."
             ],
-            c: 2,
-            e: "Números da LDB: obrigatória dos 4 aos 17 anos (art. 4º, I); 800 h no fundamental e 1.000 h no médio, 200 dias letivos (art. 24, I, Lei 14.945/2024); frequência mínima de 75% (art. 24, VI).",
+            c: 1,
+            e: "Estados: asseguram o fundamental e priorizam o médio. Municípios: educação infantil (creche e pré-escola) e, com prioridade, o fundamental. A União coordena a política nacional e organiza o sistema federal.",
             x: [
-              "Troca a idade inicial: são 4 anos (pré-escola), não 6.",
-              "Dois erros: o médio tem 1.000 horas anuais, e o mínimo é de 200 dias letivos.",
-              "Correta. Art. 24, I.",
-              "Troca o percentual: a frequência mínima é de 75%."
+              "Troca o ente: a prioridade do ensino médio é dos Estados.",
+              "Correta. Art. 10, VI, e art. 11, V.",
+              "A educação infantil é incumbência dos Municípios; a União coordena e presta assistência técnica e financeira.",
+              "Inverte as incumbências de Estados e Municípios."
             ]
           },
           {
@@ -842,20 +842,20 @@ window.LEGIS = {
         arts: "provimento, vacância, direitos, regime disciplinar e PAD",
         questoes: [
           {
-            q: "De acordo com a Lei nº 8.112/1990, quanto aos prazos de posse e de exercício:",
+            q: "Segundo a Lei nº 8.112/1990, assinale a alternativa correta.",
             o: [
-              "A posse ocorrerá no prazo de 15 dias contados da publicação do ato de provimento, e o exercício, em até 30 dias contados da posse.",
-              "A posse ocorrerá no prazo de 30 dias contados da publicação do ato de provimento, e é de 15 dias o prazo para o servidor entrar em exercício, contados da data da posse.",
-              "A posse ocorrerá no prazo de 30 dias contados da nomeação, e o exercício, em até 30 dias contados da posse.",
-              "A posse e o exercício ocorrerão, respectivamente, em 30 e 15 dias, ambos contados da publicação do ato de provimento."
+              "O estágio probatório, nos termos do art. 20 da lei, tem duração de 36 meses, durante os quais serão avaliadas a assiduidade, a disciplina, a capacidade de iniciativa, a produtividade e a responsabilidade.",
+              "A promoção e a readaptação são, ao mesmo tempo, formas de provimento e de vacância de cargo público.",
+              "A exoneração é uma das formas de provimento de cargo público.",
+              "A posse em outro cargo, ainda que acumulável, acarreta a vacância do cargo anterior."
             ],
             c: 1,
-            e: "30 para tomar posse (da publicação), 15 para entrar em exercício (da posse). Os marcos iniciais são diferentes.",
+            e: "Promoção e readaptação aparecem nas duas listas (arts. 8º e 33): o servidor sai de um cargo e entra em outro.",
             x: [
-              "Inverte os prazos.",
-              "Correta. Art. 13, § 1º, e art. 15, § 1º.",
-              "Troca o marco inicial da posse (é a publicação do ato) e o prazo do exercício (15 dias).",
-              "Troca o marco do exercício: conta da posse, não da publicação."
+              "O texto do art. 20 fala em 24 meses. Os 3 anos vêm da Constituição (estabilidade, art. 41) e da jurisprudência; em questão sobre a letra da Lei 8.112, são 24 meses.",
+              "Correta. Art. 8º, II e III (provimento) e art. 33, III e VI (vacância).",
+              "Exoneração é vacância (art. 33, I).",
+              "Só a posse em cargo INACUMULÁVEL gera vacância (art. 33, VIII)."
             ]
           },
           {
